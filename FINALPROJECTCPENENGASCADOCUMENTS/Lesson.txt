@@ -1,0 +1,788 @@
+#MathClash lessons. Start each lesson with @Topic|Grade, then plain text lines.
+#Edit this file in Notepad to change or add lessons (one @ block per topic and grade).
+
+@Addition|4
+Addition means putting numbers together to find a total.
+When we add, we combine two or more numbers. The answer is called the sum. We line up the digits by place value and add from right to left, carrying to the next column when a column adds up to 10 or more.
+Key points:
+- The answer in addition is called the sum.
+- Line up the ones, tens, hundreds (and decimal points).
+- If a column adds up to 10 or more, carry to the next column.
+- Order does not matter: 3 + 5 = 5 + 3.
+Formulas:
+- Addend + Addend = Sum
+Example: What is 358 + 467?
+Step 1: Add the ones: 8 + 7 = 15. Write 5 and carry 1.
+Step 2: Add the tens: 5 + 6 + 1 = 12. Write 2 and carry 1.
+Step 3: Add the hundreds: 3 + 4 + 1 = 8.
+Step 4: The answer is 825.
+
+@Addition|5
+Addition means putting numbers together to find a total.
+When we add, we combine two or more numbers. The answer is called the sum. We line up the digits by place value and add from right to left, carrying to the next column when a column adds up to 10 or more.
+Key points:
+- The answer in addition is called the sum.
+- Line up the ones, tens, hundreds (and decimal points).
+- If a column adds up to 10 or more, carry to the next column.
+- Order does not matter: 3 + 5 = 5 + 3.
+Formulas:
+- Addend + Addend = Sum
+Example: What is 4,236 + 3,785?
+Step 1: Ones: 6 + 5 = 11. Write 1, carry 1.
+Step 2: Tens: 3 + 8 + 1 = 12. Write 2, carry 1.
+Step 3: Hundreds: 2 + 7 + 1 = 10. Write 0, carry 1.
+Step 4: Thousands: 4 + 3 + 1 = 8.
+Step 5: The answer is 8,021.
+
+@Addition|6
+Addition means putting numbers together to find a total.
+When we add, we combine two or more numbers. The answer is called the sum. We line up the digits by place value and add from right to left, carrying to the next column when a column adds up to 10 or more.
+Key points:
+- The answer in addition is called the sum.
+- Line up the ones, tens, hundreds (and decimal points).
+- If a column adds up to 10 or more, carry to the next column.
+- Order does not matter: 3 + 5 = 5 + 3.
+Formulas:
+- Addend + Addend = Sum
+Example: What is 2.75 + 3.4 + 1.85?
+Step 1: Line up the decimal points and write 3.4 as 3.40.
+Step 2: Add the first two: 2.75 + 3.40 = 6.15.
+Step 3: Add the last: 6.15 + 1.85 = 8.00.
+Step 4: The answer is 8.
+
+@Subtraction|4
+Subtraction means taking away to find what is left or the difference between two numbers.
+When we subtract, we take a smaller number away from a bigger one. The answer is called the difference. We subtract from right to left and borrow from the next column when the top digit is too small.
+Key points:
+- The answer in subtraction is called the difference.
+- Line up the place values.
+- If the top digit is smaller, borrow 1 from the next column (it becomes 10 in this column).
+- Check your answer by adding the difference back to the number you subtracted.
+Formulas:
+- Minuend - Subtrahend = Difference
+- Check: Difference + Subtrahend = Minuend
+Example: What is 704 - 358?
+Step 1: Ones: 4 is too small to take away 8. Borrow from the tens, but the tens digit is 0, so borrow from the hundreds first.
+Step 2: Now we have 6 hundreds, 9 tens and 14 ones.
+Step 3: Ones: 14 - 8 = 6. Tens: 9 - 5 = 4. Hundreds: 6 - 3 = 3.
+Step 4: The answer is 346.
+
+@Subtraction|5
+Subtraction means taking away to find what is left or the difference between two numbers.
+When we subtract, we take a smaller number away from a bigger one. The answer is called the difference. We subtract from right to left and borrow from the next column when the top digit is too small.
+Key points:
+- The answer in subtraction is called the difference.
+- Line up the place values.
+- If the top digit is smaller, borrow 1 from the next column (it becomes 10 in this column).
+- Check your answer by adding the difference back to the number you subtracted.
+Formulas:
+- Minuend - Subtrahend = Difference
+- Check: Difference + Subtrahend = Minuend
+Example: What is 9,000 - 4,567?
+Step 1: Count up from 4,567 to 5,000: that is 433.
+Step 2: Count up from 5,000 to 9,000: that is 4,000.
+Step 3: Add the parts: 433 + 4,000 = 4,433.
+Step 4: The answer is 4,433.
+
+@Subtraction|6
+Subtraction means taking away to find what is left or the difference between two numbers.
+When we subtract, we take a smaller number away from a bigger one. The answer is called the difference. We subtract from right to left and borrow from the next column when the top digit is too small.
+Key points:
+- The answer in subtraction is called the difference.
+- Line up the place values.
+- If the top digit is smaller, borrow 1 from the next column (it becomes 10 in this column).
+- Check your answer by adding the difference back to the number you subtracted.
+Formulas:
+- Minuend - Subtrahend = Difference
+- Check: Difference + Subtrahend = Minuend
+Example: What is 12.5 - 4.75?
+Step 1: Write 12.5 as 12.50 so the decimals line up.
+Step 2: Subtract the whole number part: 12.50 - 4 = 8.50.
+Step 3: Subtract the decimal part: 8.50 - 0.75 = 7.75.
+Step 4: The answer is 7.75.
+
+@Multiplication|4
+Multiplication is a fast way to add the same number many times.
+When we multiply, we find the total of equal groups. The numbers we multiply are called factors and the answer is called the product. For bigger numbers we multiply by each digit and add the partial products.
+Key points:
+- The numbers multiplied are factors; the answer is the product.
+- 3 x 4 means 4 + 4 + 4.
+- Multiplying by 10 adds a zero; by 100 adds two zeros.
+- Order does not matter: 6 x 7 = 7 x 6.
+Formulas:
+- Factor x Factor = Product
+Example: What is 23 x 4?
+Step 1: Ones: 3 x 4 = 12. Write 2, carry 1.
+Step 2: Tens: 2 x 4 = 8, plus the carried 1 = 9.
+Step 3: The answer is 92.
+
+@Multiplication|5
+Multiplication is a fast way to add the same number many times.
+When we multiply, we find the total of equal groups. The numbers we multiply are called factors and the answer is called the product. For bigger numbers we multiply by each digit and add the partial products.
+Key points:
+- The numbers multiplied are factors; the answer is the product.
+- 3 x 4 means 4 + 4 + 4.
+- Multiplying by 10 adds a zero; by 100 adds two zeros.
+- Order does not matter: 6 x 7 = 7 x 6.
+Formulas:
+- Factor x Factor = Product
+Example: What is 36 x 24?
+Step 1: Multiply by the ones digit: 36 x 4 = 144.
+Step 2: Multiply by the tens digit: 36 x 20 = 720.
+Step 3: Add the partial products: 144 + 720 = 864.
+Step 4: The answer is 864.
+
+@Multiplication|6
+Multiplication is a fast way to add the same number many times.
+When we multiply, we find the total of equal groups. The numbers we multiply are called factors and the answer is called the product. For bigger numbers we multiply by each digit and add the partial products.
+Key points:
+- The numbers multiplied are factors; the answer is the product.
+- 3 x 4 means 4 + 4 + 4.
+- Multiplying by 10 adds a zero; by 100 adds two zeros.
+- Order does not matter: 6 x 7 = 7 x 6.
+Formulas:
+- Factor x Factor = Product
+Example: What is 4.5 x 3.2?
+Step 1: Ignore the decimal points: 45 x 32 = 1,440.
+Step 2: Count the decimal places in both factors: 1 + 1 = 2.
+Step 3: Put 2 decimal places in the product: 14.40.
+Step 4: The answer is 14.4.
+
+@Division|4
+Division means sharing a number equally or finding how many groups fit in a number.
+When we divide, we split the dividend into equal parts using the divisor. The answer is called the quotient. We divide from left to right, and any leftover is called the remainder.
+Key points:
+- Dividend / Divisor = Quotient.
+- Division is the opposite of multiplication.
+- A remainder is what is left over after sharing equally.
+- Check: Quotient x Divisor = Dividend.
+Formulas:
+- Dividend / Divisor = Quotient
+- Check: Quotient x Divisor = Dividend
+Example: What is 84 / 4?
+Step 1: Tens: 8 / 4 = 2.
+Step 2: Ones: 4 / 4 = 1.
+Step 3: The answer is 21.
+
+@Division|5
+Division means sharing a number equally or finding how many groups fit in a number.
+When we divide, we split the dividend into equal parts using the divisor. The answer is called the quotient. We divide from left to right, and any leftover is called the remainder.
+Key points:
+- Dividend / Divisor = Quotient.
+- Division is the opposite of multiplication.
+- A remainder is what is left over after sharing equally.
+- Check: Quotient x Divisor = Dividend.
+Formulas:
+- Dividend / Divisor = Quotient
+- Check: Quotient x Divisor = Dividend
+Example: What is 756 / 6?
+Step 1: 7 / 6 = 1 remainder 1. Write 1.
+Step 2: Bring down 5 to make 15. 15 / 6 = 2 remainder 3. Write 2.
+Step 3: Bring down 6 to make 36. 36 / 6 = 6. Write 6.
+Step 4: The answer is 126.
+
+@Division|6
+Division means sharing a number equally or finding how many groups fit in a number.
+When we divide, we split the dividend into equal parts using the divisor. The answer is called the quotient. We divide from left to right, and any leftover is called the remainder.
+Key points:
+- Dividend / Divisor = Quotient.
+- Division is the opposite of multiplication.
+- A remainder is what is left over after sharing equally.
+- Check: Quotient x Divisor = Dividend.
+Formulas:
+- Dividend / Divisor = Quotient
+- Check: Quotient x Divisor = Dividend
+Example: What is 7.5 / 2.5?
+Step 1: Multiply both numbers by 10 to remove the decimals: 75 / 25.
+Step 2: 75 / 25 = 3.
+Step 3: The answer is 3.
+
+@UnitsofMeasurement|4
+We use units to measure how long, how heavy or how much a container holds.
+Length is measured in mm, cm, m and km. Mass is measured in g and kg. Capacity is measured in mL and L. To change a big unit to a small unit we multiply; to change a small unit to a big unit we divide.
+Key points:
+- Length: mm, cm, m, km.
+- Mass: g, kg.
+- Capacity: mL, L.
+- Big unit to small unit: multiply. Small unit to big unit: divide.
+Formulas:
+- 1 cm = 10 mm
+- 1 m = 100 cm
+- 1 km = 1,000 m
+- 1 kg = 1,000 g
+- 1 L = 1,000 mL
+Example: Convert 3 m to cm.
+Step 1: Meters are bigger than centimeters, so we multiply.
+Step 2: 1 m = 100 cm, so 3 x 100 = 300.
+Step 3: The answer is 300 cm.
+
+@UnitsofMeasurement|5
+We use units to measure how long, how heavy or how much a container holds.
+Length is measured in mm, cm, m and km. Mass is measured in g and kg. Capacity is measured in mL and L. To change a big unit to a small unit we multiply; to change a small unit to a big unit we divide.
+Key points:
+- Length: mm, cm, m, km.
+- Mass: g, kg.
+- Capacity: mL, L.
+- Big unit to small unit: multiply. Small unit to big unit: divide.
+Formulas:
+- 1 cm = 10 mm
+- 1 m = 100 cm
+- 1 km = 1,000 m
+- 1 kg = 1,000 g
+- 1 L = 1,000 mL
+Example: Convert 2.5 kg to g.
+Step 1: Kilograms are bigger than grams, so we multiply.
+Step 2: 1 kg = 1,000 g, so 2.5 x 1,000 = 2,500.
+Step 3: The answer is 2,500 g.
+
+@UnitsofMeasurement|6
+We use units to measure how long, how heavy or how much a container holds.
+Length is measured in mm, cm, m and km. Mass is measured in g and kg. Capacity is measured in mL and L. To change a big unit to a small unit we multiply; to change a small unit to a big unit we divide.
+Key points:
+- Length: mm, cm, m, km.
+- Mass: g, kg.
+- Capacity: mL, L.
+- Big unit to small unit: multiply. Small unit to big unit: divide.
+Formulas:
+- 1 cm = 10 mm
+- 1 m = 100 cm
+- 1 km = 1,000 m
+- 1 kg = 1,000 g
+- 1 L = 1,000 mL
+Example: Convert 3,450 mL to L.
+Step 1: Milliliters are smaller than liters, so we divide.
+Step 2: 1 L = 1,000 mL, so 3,450 / 1,000 = 3.45.
+Step 3: The answer is 3.45 L.
+
+@Perimeter|4
+Perimeter is the distance all the way around a shape.
+To find the perimeter, add the lengths of all the sides. For a rectangle or a square we can use a shortcut formula. Perimeter is measured in units of length such as cm or m.
+Key points:
+- Perimeter is the total length around a shape.
+- A square has 4 equal sides.
+- A rectangle has 2 long sides and 2 short sides.
+- Use units of length (cm, m).
+Formulas:
+- Square: P = 4 x side
+- Rectangle: P = 2 x (length + width)
+- Triangle: P = side a + side b + side c
+Example: A square has a side of 6 cm. What is its perimeter?
+Step 1: A square has 4 equal sides.
+Step 2: P = 4 x 6 = 24.
+Step 3: The perimeter is 24 cm.
+
+@Perimeter|5
+Perimeter is the distance all the way around a shape.
+To find the perimeter, add the lengths of all the sides. For a rectangle or a square we can use a shortcut formula. Perimeter is measured in units of length such as cm or m.
+Key points:
+- Perimeter is the total length around a shape.
+- A square has 4 equal sides.
+- A rectangle has 2 long sides and 2 short sides.
+- Use units of length (cm, m).
+Formulas:
+- Square: P = 4 x side
+- Rectangle: P = 2 x (length + width)
+- Triangle: P = side a + side b + side c
+Example: A rectangle is 12 cm long and 7 cm wide. What is its perimeter?
+Step 1: Add length and width: 12 + 7 = 19.
+Step 2: Multiply by 2: 2 x 19 = 38.
+Step 3: The perimeter is 38 cm.
+
+@Perimeter|6
+Perimeter is the distance all the way around a shape.
+To find the perimeter, add the lengths of all the sides. For a rectangle or a square we can use a shortcut formula. Perimeter is measured in units of length such as cm or m.
+Key points:
+- Perimeter is the total length around a shape.
+- A square has 4 equal sides.
+- A rectangle has 2 long sides and 2 short sides.
+- Use units of length (cm, m).
+Formulas:
+- Square: P = 4 x side
+- Rectangle: P = 2 x (length + width)
+- Triangle: P = side a + side b + side c
+Example: A triangle has sides 7.5 cm, 8.5 cm and 10 cm. What is its perimeter?
+Step 1: Add the first two sides: 7.5 + 8.5 = 16.
+Step 2: Add the third side: 16 + 10 = 26.
+Step 3: The perimeter is 26 cm.
+
+@Area|4
+Area is the amount of flat space inside a shape.
+Area tells us how many unit squares cover a shape. For a rectangle we multiply length by width. A triangle is half of a rectangle, so we multiply base by height and divide by 2. Area is measured in square units.
+Key points:
+- Area is the space inside a shape.
+- Use square units (square cm, square m).
+- A square is a rectangle with equal sides.
+- A triangle is half of a rectangle.
+Formulas:
+- Rectangle: A = length x width
+- Square: A = side x side
+- Triangle: A = (base x height) / 2
+Example: A rectangle is 8 m long and 5 m wide. What is its area?
+Step 1: A = length x width.
+Step 2: A = 8 x 5 = 40.
+Step 3: The area is 40 square meters.
+
+@Area|5
+Area is the amount of flat space inside a shape.
+Area tells us how many unit squares cover a shape. For a rectangle we multiply length by width. A triangle is half of a rectangle, so we multiply base by height and divide by 2. Area is measured in square units.
+Key points:
+- Area is the space inside a shape.
+- Use square units (square cm, square m).
+- A square is a rectangle with equal sides.
+- A triangle is half of a rectangle.
+Formulas:
+- Rectangle: A = length x width
+- Square: A = side x side
+- Triangle: A = (base x height) / 2
+Example: A square has a side of 9 cm. What is its area?
+Step 1: A = side x side.
+Step 2: A = 9 x 9 = 81.
+Step 3: The area is 81 square cm.
+
+@Area|6
+Area is the amount of flat space inside a shape.
+Area tells us how many unit squares cover a shape. For a rectangle we multiply length by width. A triangle is half of a rectangle, so we multiply base by height and divide by 2. Area is measured in square units.
+Key points:
+- Area is the space inside a shape.
+- Use square units (square cm, square m).
+- A square is a rectangle with equal sides.
+- A triangle is half of a rectangle.
+Formulas:
+- Rectangle: A = length x width
+- Square: A = side x side
+- Triangle: A = (base x height) / 2
+Example: A triangle has a base of 12 cm and a height of 7 cm. What is its area?
+Step 1: Multiply base by height: 12 x 7 = 84.
+Step 2: Divide by 2: 84 / 2 = 42.
+Step 3: The area is 42 square cm.
+
+@Volume|4
+Volume is the amount of space inside a solid (3D) object.
+Volume tells us how many unit cubes fit inside a solid. For a box we multiply length, width and height. Volume is measured in cubic units such as cubic cm.
+Key points:
+- Volume is the space inside a 3D shape.
+- Use cubic units (cubic cm, cubic m).
+- A cube has all sides equal.
+- A box has length, width and height.
+Formulas:
+- Cube: V = side x side x side
+- Rectangular prism: V = length x width x height
+Example: A cube has a side of 3 cm. What is its volume?
+Step 1: V = side x side x side.
+Step 2: V = 3 x 3 x 3 = 27.
+Step 3: The volume is 27 cubic cm.
+
+@Volume|5
+Volume is the amount of space inside a solid (3D) object.
+Volume tells us how many unit cubes fit inside a solid. For a box we multiply length, width and height. Volume is measured in cubic units such as cubic cm.
+Key points:
+- Volume is the space inside a 3D shape.
+- Use cubic units (cubic cm, cubic m).
+- A cube has all sides equal.
+- A box has length, width and height.
+Formulas:
+- Cube: V = side x side x side
+- Rectangular prism: V = length x width x height
+Example: A box is 6 cm long, 4 cm wide and 5 cm high. What is its volume?
+Step 1: Multiply length and width: 6 x 4 = 24.
+Step 2: Multiply by the height: 24 x 5 = 120.
+Step 3: The volume is 120 cubic cm.
+
+@Volume|6
+Volume is the amount of space inside a solid (3D) object.
+Volume tells us how many unit cubes fit inside a solid. For a box we multiply length, width and height. Volume is measured in cubic units such as cubic cm.
+Key points:
+- Volume is the space inside a 3D shape.
+- Use cubic units (cubic cm, cubic m).
+- A cube has all sides equal.
+- A box has length, width and height.
+Formulas:
+- Cube: V = side x side x side
+- Rectangular prism: V = length x width x height
+Example: A prism is 2.5 cm long, 4 cm wide and 6 cm high. What is its volume?
+Step 1: Multiply length and width: 2.5 x 4 = 10.
+Step 2: Multiply by the height: 10 x 6 = 60.
+Step 3: The volume is 60 cubic cm.
+
+@Angles|4
+An angle is formed when two lines meet at a point. We measure angles in degrees.
+Angles are named by their size. A right angle is exactly 90 degrees. Acute angles are smaller than 90, obtuse angles are between 90 and 180, and a straight angle is exactly 180 degrees.
+Key points:
+- Right angle = 90 degrees.
+- Acute angle is less than 90 degrees.
+- Obtuse angle is more than 90 and less than 180 degrees.
+- Straight angle = 180 degrees; full turn = 360 degrees.
+Formulas:
+- Complementary angles add up to 90 degrees.
+- Supplementary angles add up to 180 degrees.
+- Angles in a triangle add up to 180 degrees.
+Example: What is the complement of a 35 degree angle?
+Step 1: Complementary angles add up to 90 degrees.
+Step 2: 90 - 35 = 55.
+Step 3: The answer is 55 degrees.
+
+@Angles|5
+An angle is formed when two lines meet at a point. We measure angles in degrees.
+Angles are named by their size. A right angle is exactly 90 degrees. Acute angles are smaller than 90, obtuse angles are between 90 and 180, and a straight angle is exactly 180 degrees.
+Key points:
+- Right angle = 90 degrees.
+- Acute angle is less than 90 degrees.
+- Obtuse angle is more than 90 and less than 180 degrees.
+- Straight angle = 180 degrees; full turn = 360 degrees.
+Formulas:
+- Complementary angles add up to 90 degrees.
+- Supplementary angles add up to 180 degrees.
+- Angles in a triangle add up to 180 degrees.
+Example: What is the supplement of a 120 degree angle?
+Step 1: Supplementary angles add up to 180 degrees.
+Step 2: 180 - 120 = 60.
+Step 3: The answer is 60 degrees.
+
+@Angles|6
+An angle is formed when two lines meet at a point. We measure angles in degrees.
+Angles are named by their size. A right angle is exactly 90 degrees. Acute angles are smaller than 90, obtuse angles are between 90 and 180, and a straight angle is exactly 180 degrees.
+Key points:
+- Right angle = 90 degrees.
+- Acute angle is less than 90 degrees.
+- Obtuse angle is more than 90 and less than 180 degrees.
+- Straight angle = 180 degrees; full turn = 360 degrees.
+Formulas:
+- Complementary angles add up to 90 degrees.
+- Supplementary angles add up to 180 degrees.
+- Angles in a triangle add up to 180 degrees.
+Example: Two angles of a triangle are 65 degrees and 48 degrees. What is the third angle?
+Step 1: Add the two known angles: 65 + 48 = 113.
+Step 2: Angles in a triangle add up to 180: 180 - 113 = 67.
+Step 3: The third angle is 67 degrees.
+
+@Triangles|4
+A triangle is a closed shape with 3 straight sides and 3 angles.
+Triangles are named by their sides. An equilateral triangle has 3 equal sides, an isosceles triangle has 2 equal sides, and a scalene triangle has no equal sides. The 3 angles of any triangle always add up to 180 degrees.
+Key points:
+- Every triangle has 3 sides and 3 angles.
+- Equilateral: 3 equal sides and 3 equal angles.
+- Isosceles: 2 equal sides and 2 equal angles.
+- Scalene: no equal sides.
+Formulas:
+- Angles in a triangle: a + b + c = 180 degrees
+- Perimeter = side a + side b + side c
+Example: How many sides does a triangle have?
+Step 1: A triangle is a closed shape made of straight sides.
+Step 2: 'Tri' means three, so it has 3 sides (and 3 angles).
+Step 3: The answer is 3.
+
+@Triangles|5
+A triangle is a closed shape with 3 straight sides and 3 angles.
+Triangles are named by their sides. An equilateral triangle has 3 equal sides, an isosceles triangle has 2 equal sides, and a scalene triangle has no equal sides. The 3 angles of any triangle always add up to 180 degrees.
+Key points:
+- Every triangle has 3 sides and 3 angles.
+- Equilateral: 3 equal sides and 3 equal angles.
+- Isosceles: 2 equal sides and 2 equal angles.
+- Scalene: no equal sides.
+Formulas:
+- Angles in a triangle: a + b + c = 180 degrees
+- Perimeter = side a + side b + side c
+Example: In an isosceles triangle two angles are each 50 degrees. What is the third angle?
+Step 1: Add the two known angles: 50 + 50 = 100.
+Step 2: Subtract from 180: 180 - 100 = 80.
+Step 3: The third angle is 80 degrees.
+
+@Triangles|6
+A triangle is a closed shape with 3 straight sides and 3 angles.
+Triangles are named by their sides. An equilateral triangle has 3 equal sides, an isosceles triangle has 2 equal sides, and a scalene triangle has no equal sides. The 3 angles of any triangle always add up to 180 degrees.
+Key points:
+- Every triangle has 3 sides and 3 angles.
+- Equilateral: 3 equal sides and 3 equal angles.
+- Isosceles: 2 equal sides and 2 equal angles.
+- Scalene: no equal sides.
+Formulas:
+- Angles in a triangle: a + b + c = 180 degrees
+- Perimeter = side a + side b + side c
+Example: What is the size of each angle in an equilateral triangle?
+Step 1: All 3 angles are equal and add up to 180 degrees.
+Step 2: 180 / 3 = 60.
+Step 3: Each angle is 60 degrees.
+
+@Polygons|4
+A polygon is a closed flat shape made of straight sides.
+Polygons are named by their number of sides: triangle (3), quadrilateral (4), pentagon (5), hexagon (6), heptagon (7) and octagon (8). A regular polygon has all sides and all angles equal.
+Key points:
+- Pentagon = 5 sides, hexagon = 6, heptagon = 7, octagon = 8.
+- A regular polygon has equal sides and equal angles.
+- The number of sides equals the number of corners (vertices).
+Formulas:
+- Perimeter of a regular polygon = number of sides x side length
+- Sum of the angles inside a polygon = (n - 2) x 180 degrees
+Example: How many sides does an octagon have?
+Step 1: 'Octa' means eight.
+Step 2: An octagon has 8 sides.
+Step 3: The answer is 8.
+
+@Polygons|5
+A polygon is a closed flat shape made of straight sides.
+Polygons are named by their number of sides: triangle (3), quadrilateral (4), pentagon (5), hexagon (6), heptagon (7) and octagon (8). A regular polygon has all sides and all angles equal.
+Key points:
+- Pentagon = 5 sides, hexagon = 6, heptagon = 7, octagon = 8.
+- A regular polygon has equal sides and equal angles.
+- The number of sides equals the number of corners (vertices).
+Formulas:
+- Perimeter of a regular polygon = number of sides x side length
+- Sum of the angles inside a polygon = (n - 2) x 180 degrees
+Example: A regular pentagon has a side of 7 cm. What is its perimeter?
+Step 1: A pentagon has 5 equal sides.
+Step 2: P = 5 x 7 = 35.
+Step 3: The perimeter is 35 cm.
+
+@Polygons|6
+A polygon is a closed flat shape made of straight sides.
+Polygons are named by their number of sides: triangle (3), quadrilateral (4), pentagon (5), hexagon (6), heptagon (7) and octagon (8). A regular polygon has all sides and all angles equal.
+Key points:
+- Pentagon = 5 sides, hexagon = 6, heptagon = 7, octagon = 8.
+- A regular polygon has equal sides and equal angles.
+- The number of sides equals the number of corners (vertices).
+Formulas:
+- Perimeter of a regular polygon = number of sides x side length
+- Sum of the angles inside a polygon = (n - 2) x 180 degrees
+Example: What is the sum of the interior angles of a hexagon?
+Step 1: A hexagon has n = 6 sides.
+Step 2: (n - 2) = 6 - 2 = 4.
+Step 3: 4 x 180 = 720.
+Step 4: The sum is 720 degrees.
+
+@Symmetry|4
+A shape has symmetry when one half is a mirror image of the other half.
+The fold line that splits a shape into two matching halves is called a line of symmetry. Different shapes have different numbers of lines of symmetry.
+Key points:
+- A line of symmetry is a mirror (fold) line.
+- A rectangle has 2 lines of symmetry; a square has 4.
+- An equilateral triangle has 3 lines of symmetry.
+- A circle has endless lines of symmetry.
+Formulas:
+- A regular polygon with n sides has n lines of symmetry.
+Example: How many lines of symmetry does a rectangle (that is not a square) have?
+Step 1: Fold it down the middle from top to bottom: both halves match (1).
+Step 2: Fold it across the middle from left to right: both halves match (2).
+Step 3: Folding along the diagonals does NOT make matching halves.
+Step 4: The answer is 2.
+
+@Symmetry|5
+A shape has symmetry when one half is a mirror image of the other half.
+The fold line that splits a shape into two matching halves is called a line of symmetry. Different shapes have different numbers of lines of symmetry.
+Key points:
+- A line of symmetry is a mirror (fold) line.
+- A rectangle has 2 lines of symmetry; a square has 4.
+- An equilateral triangle has 3 lines of symmetry.
+- A circle has endless lines of symmetry.
+Formulas:
+- A regular polygon with n sides has n lines of symmetry.
+Example: How many lines of symmetry does a square have?
+Step 1: Vertical middle line (1) and horizontal middle line (2).
+Step 2: Two diagonal lines (3 and 4).
+Step 3: The answer is 4.
+
+@Symmetry|6
+A shape has symmetry when one half is a mirror image of the other half.
+The fold line that splits a shape into two matching halves is called a line of symmetry. Different shapes have different numbers of lines of symmetry.
+Key points:
+- A line of symmetry is a mirror (fold) line.
+- A rectangle has 2 lines of symmetry; a square has 4.
+- An equilateral triangle has 3 lines of symmetry.
+- A circle has endless lines of symmetry.
+Formulas:
+- A regular polygon with n sides has n lines of symmetry.
+Example: How many lines of symmetry does a regular hexagon have?
+Step 1: A regular polygon with n sides has n lines of symmetry.
+Step 2: A hexagon has 6 sides.
+Step 3: The answer is 6.
+
+@NumberPattern|4
+A number pattern is a list of numbers that follows a rule.
+To find the rule, look at how each number changes to the next one. The rule can add, subtract, multiply or divide by the same number, or the change itself can grow. Once you know the rule, you can find the next number.
+Key points:
+- Find the difference between neighboring numbers.
+- If the difference is always the same, add or subtract it.
+- If the numbers are multiplied each time, find the multiplier.
+- Test the rule on every pair before you answer.
+Formulas:
+- Next number = previous number + common difference
+- Next number = previous number x multiplier
+Example: What comes next: 5, 10, 15, 20, ___ ?
+Step 1: 10 - 5 = 5, 15 - 10 = 5, 20 - 15 = 5.
+Step 2: The rule is add 5.
+Step 3: 20 + 5 = 25. The answer is 25.
+
+@NumberPattern|5
+A number pattern is a list of numbers that follows a rule.
+To find the rule, look at how each number changes to the next one. The rule can add, subtract, multiply or divide by the same number, or the change itself can grow. Once you know the rule, you can find the next number.
+Key points:
+- Find the difference between neighboring numbers.
+- If the difference is always the same, add or subtract it.
+- If the numbers are multiplied each time, find the multiplier.
+- Test the rule on every pair before you answer.
+Formulas:
+- Next number = previous number + common difference
+- Next number = previous number x multiplier
+Example: What comes next: 3, 6, 12, 24, ___ ?
+Step 1: 3 x 2 = 6, 6 x 2 = 12, 12 x 2 = 24.
+Step 2: The rule is multiply by 2.
+Step 3: 24 x 2 = 48. The answer is 48.
+
+@NumberPattern|6
+A number pattern is a list of numbers that follows a rule.
+To find the rule, look at how each number changes to the next one. The rule can add, subtract, multiply or divide by the same number, or the change itself can grow. Once you know the rule, you can find the next number.
+Key points:
+- Find the difference between neighboring numbers.
+- If the difference is always the same, add or subtract it.
+- If the numbers are multiplied each time, find the multiplier.
+- Test the rule on every pair before you answer.
+Formulas:
+- Next number = previous number + common difference
+- Next number = previous number x multiplier
+Example: What comes next: 2, 5, 10, 17, 26, ___ ?
+Step 1: The differences are 3, 5, 7, 9.
+Step 2: The difference grows by 2 each time, so the next difference is 11.
+Step 3: 26 + 11 = 37. The answer is 37.
+
+@MissingNumber|4
+A missing number problem asks us to find the number that makes a number sentence true.
+We use the opposite (inverse) operation to find the missing number. The opposite of adding is subtracting, and the opposite of multiplying is dividing. After solving, put the answer back in to check.
+Key points:
+- Addition and subtraction are opposites.
+- Multiplication and division are opposites.
+- Always check by putting your answer back into the sentence.
+Formulas:
+- ___ + a = b  means  ___ = b - a
+- ___ x a = b  means  ___ = b / a
+- ___ - a = b  means  ___ = b + a
+Example: Find the missing number: ___ + 17 = 45
+Step 1: Use the opposite of adding: subtract.
+Step 2: 45 - 17 = 28.
+Step 3: Check: 28 + 17 = 45. The answer is 28.
+
+@MissingNumber|5
+A missing number problem asks us to find the number that makes a number sentence true.
+We use the opposite (inverse) operation to find the missing number. The opposite of adding is subtracting, and the opposite of multiplying is dividing. After solving, put the answer back in to check.
+Key points:
+- Addition and subtraction are opposites.
+- Multiplication and division are opposites.
+- Always check by putting your answer back into the sentence.
+Formulas:
+- ___ + a = b  means  ___ = b - a
+- ___ x a = b  means  ___ = b / a
+- ___ - a = b  means  ___ = b + a
+Example: Find the missing number: ___ x 8 = 96
+Step 1: Use the opposite of multiplying: divide.
+Step 2: 96 / 8 = 12.
+Step 3: Check: 12 x 8 = 96. The answer is 12.
+
+@MissingNumber|6
+A missing number problem asks us to find the number that makes a number sentence true.
+We use the opposite (inverse) operation to find the missing number. The opposite of adding is subtracting, and the opposite of multiplying is dividing. After solving, put the answer back in to check.
+Key points:
+- Addition and subtraction are opposites.
+- Multiplication and division are opposites.
+- Always check by putting your answer back into the sentence.
+Formulas:
+- ___ + a = b  means  ___ = b - a
+- ___ x a = b  means  ___ = b / a
+- ___ - a = b  means  ___ = b + a
+Example: Find the missing number: ___ - 3.5 = 12.25
+Step 1: Use the opposite of subtracting: add.
+Step 2: 12.25 + 3.5 = 15.75.
+Step 3: Check: 15.75 - 3.5 = 12.25. The answer is 15.75.
+
+@BasicEquation|4
+An equation uses a letter (like x) to stand for a number we do not know yet.
+An equation is like a balanced scale. Whatever we do to one side, we must do to the other side. We use opposite operations to get x alone, then check our answer.
+Key points:
+- A letter such as x stands for an unknown number.
+- Keep the equation balanced: do the same to both sides.
+- Use opposite operations to get x alone.
+- Check by replacing x with your answer.
+Formulas:
+- x + a = b  means  x = b - a
+- a x = b  means  x = b / a
+Example: Solve: x + 9 = 20
+Step 1: Subtract 9 from both sides.
+Step 2: x = 20 - 9 = 11.
+Step 3: Check: 11 + 9 = 20. The answer is 11.
+
+@BasicEquation|5
+An equation uses a letter (like x) to stand for a number we do not know yet.
+An equation is like a balanced scale. Whatever we do to one side, we must do to the other side. We use opposite operations to get x alone, then check our answer.
+Key points:
+- A letter such as x stands for an unknown number.
+- Keep the equation balanced: do the same to both sides.
+- Use opposite operations to get x alone.
+- Check by replacing x with your answer.
+Formulas:
+- x + a = b  means  x = b - a
+- a x = b  means  x = b / a
+Example: Solve: 3x = 27
+Step 1: 3x means 3 times x. Divide both sides by 3.
+Step 2: x = 27 / 3 = 9.
+Step 3: Check: 3 x 9 = 27. The answer is 9.
+
+@BasicEquation|6
+An equation uses a letter (like x) to stand for a number we do not know yet.
+An equation is like a balanced scale. Whatever we do to one side, we must do to the other side. We use opposite operations to get x alone, then check our answer.
+Key points:
+- A letter such as x stands for an unknown number.
+- Keep the equation balanced: do the same to both sides.
+- Use opposite operations to get x alone.
+- Check by replacing x with your answer.
+Formulas:
+- x + a = b  means  x = b - a
+- a x = b  means  x = b / a
+Example: Solve: 5x - 7 = 38
+Step 1: Add 7 to both sides: 5x = 45.
+Step 2: Divide both sides by 5: x = 9.
+Step 3: Check: 5 x 9 - 7 = 38. The answer is 9.
+
+@RatioProportion|4
+A ratio compares two quantities. A proportion says two ratios are equal.
+A ratio like 3:5 tells us that for every 3 of one thing there are 5 of another. When two ratios are equal they form a proportion, and we can use it to find a missing amount, often by finding the value of one part first.
+Key points:
+- A ratio can be written as a:b.
+- Equal ratios are called a proportion.
+- Find the value of ONE part (unit rate) first.
+- Multiply or divide both parts by the same number to get an equal ratio.
+Formulas:
+- a / b = c / d  means  a x d = b x c
+- Value of one part = total / number of parts
+Example: One pencil costs 5 pesos. How much do 4 pencils cost?
+Step 1: The ratio is 1 pencil : 5 pesos.
+Step 2: For 4 pencils, multiply both parts by 4.
+Step 3: 4 x 5 = 20. The answer is 20 pesos.
+
+@RatioProportion|5
+A ratio compares two quantities. A proportion says two ratios are equal.
+A ratio like 3:5 tells us that for every 3 of one thing there are 5 of another. When two ratios are equal they form a proportion, and we can use it to find a missing amount, often by finding the value of one part first.
+Key points:
+- A ratio can be written as a:b.
+- Equal ratios are called a proportion.
+- Find the value of ONE part (unit rate) first.
+- Multiply or divide both parts by the same number to get an equal ratio.
+Formulas:
+- a / b = c / d  means  a x d = b x c
+- Value of one part = total / number of parts
+Example: 2 cups of rice feed 6 people. How many cups feed 15 people?
+Step 1: Set up the proportion: 2 / 6 = x / 15.
+Step 2: Cross-multiply: 6 x = 2 x 15 = 30.
+Step 3: x = 30 / 6 = 5. The answer is 5 cups.
+
+@RatioProportion|6
+A ratio compares two quantities. A proportion says two ratios are equal.
+A ratio like 3:5 tells us that for every 3 of one thing there are 5 of another. When two ratios are equal they form a proportion, and we can use it to find a missing amount, often by finding the value of one part first.
+Key points:
+- A ratio can be written as a:b.
+- Equal ratios are called a proportion.
+- Find the value of ONE part (unit rate) first.
+- Multiply or divide both parts by the same number to get an equal ratio.
+Formulas:
+- a / b = c / d  means  a x d = b x c
+- Value of one part = total / number of parts
+Example: The ratio of boys to girls is 3:5. There are 24 boys. How many girls are there?
+Step 1: 3 parts are 24 boys, so 1 part = 24 / 3 = 8.
+Step 2: Girls are 5 parts: 5 x 8 = 40.
+Step 3: The answer is 40 girls.

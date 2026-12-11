@@ -1,0 +1,577 @@
+#Format:Grade|Subject|Difficulty|Question|Answer|Topic
+4|Arithmetic|Easy|Kim has 39 marbles. Sam gives Kim 60 more marbles. How many marbles does Kim have now?|99|Addition
+4|Arithmetic|Easy|Ana had 95 coins and gave away 41. How many coins are left?|54|Subtraction
+4|Arithmetic|Easy|What is 2 x 11?|22|Multiplication
+4|Arithmetic|Easy|What is 21 divided by 7?|3|Division
+4|Arithmetic|Easy|What is 84 + 27?|111|Addition
+4|Arithmetic|Easy|What is 67 - 13?|54|Subtraction
+4|Arithmetic|Easy|What is 2 x 12?|24|Multiplication
+4|Arithmetic|Easy|What is 14 divided by 7?|2|Division
+4|Arithmetic|Easy|What is 85 + 32?|117|Addition
+4|Arithmetic|Easy|What is 97 - 68?|29|Subtraction
+4|Arithmetic|Easy|What is 4 x 4?|16|Multiplication
+4|Arithmetic|Easy|What is 12 divided by 3?|4|Division
+4|Arithmetic|Easy|What is 72 + 54?|126|Addition
+4|Arithmetic|Easy|What is 87 - 53?|34|Subtraction
+4|Arithmetic|Easy|What is 11 x 12?|132|Multiplication
+4|Arithmetic|Easy|Leo shares 28 beads equally among 4 friends. How many beads does each friend get?|7|Division
+4|Arithmetic|Medium|What is 678 + 921?|1599|Addition
+4|Arithmetic|Medium|Leo had 787 beads and gave away 486. How many beads are left?|301|Subtraction
+4|Arithmetic|Medium|What is 29 x 8?|232|Multiplication
+4|Arithmetic|Medium|What is 98 divided by 7?|14|Division
+4|Arithmetic|Medium|What is 777 + 721?|1498|Addition
+4|Arithmetic|Medium|What is 637 - 308?|329|Subtraction
+4|Arithmetic|Medium|What is 56 x 5?|280|Multiplication
+4|Arithmetic|Medium|What is 189 divided by 9?|21|Division
+4|Arithmetic|Medium|What is 580 + 401?|981|Addition
+4|Arithmetic|Medium|What is 875 - 566?|309|Subtraction
+4|Arithmetic|Medium|A folder costs 88 pesos. How much do 4 folders cost?|352|Multiplication
+4|Arithmetic|Medium|What is 105 divided by 7?|15|Division
+4|Arithmetic|Medium|What is 619 + 480?|1099|Addition
+4|Arithmetic|Medium|What is 630 - 543?|87|Subtraction
+4|Arithmetic|Medium|What is 54 x 5?|270|Multiplication
+4|Arithmetic|Medium|Nico shares 112 mangoes equally among 4 friends. How many mangoes does each friend get?|28|Division
+4|Arithmetic|Hard|What is 702 + 440 + 533?|1675|Addition
+4|Arithmetic|Hard|What is 6487 - 6132?|355|Subtraction
+4|Arithmetic|Hard|What is 936 x 9?|8424|Multiplication
+4|Arithmetic|Hard|Rosa shares 1496 candies equally among 8 friends. How many candies does each friend get?|187|Division
+4|Arithmetic|Hard|Joy has 4751 books. Carla gives Joy 1997 more books. How many books does Joy have now?|6748|Addition
+4|Arithmetic|Hard|Hana had 9979 pencils and gave away 8941. How many pencils are left?|1038|Subtraction
+4|Arithmetic|Hard|A ruler costs 16 pesos. How much do 27 rulers cost?|432|Multiplication
+4|Arithmetic|Hard|Leo shares 266 stamps equally among 2 friends. How many stamps does each friend get?|133|Division
+4|Arithmetic|Hard|What is 731 + 655 + 103?|1489|Addition
+4|Arithmetic|Hard|Nico had 9226 coins and gave away 5493. How many coins are left?|3733|Subtraction
+4|Arithmetic|Hard|What is 14 x 22?|308|Multiplication
+4|Arithmetic|Hard|What is 1374 divided by 6?|229|Division
+4|Arithmetic|Hard|What is 137 + 681 + 205?|1023|Addition
+4|Arithmetic|Hard|What is 6091 - 2642?|3449|Subtraction
+4|Arithmetic|Hard|A ticket costs 11 pesos. How much do 29 tickets cost?|319|Multiplication
+4|Arithmetic|Hard|What is 740 divided by 4?|185|Division
+4|Measurement|Easy|How many centimeters are in 1 meter?|100|UnitsofMeasurement
+4|Measurement|Easy|A square has a side of 5 cm. What is its perimeter in centimeters?|20|Perimeter
+4|Measurement|Easy|A rectangle is 9 cm long and 5 cm wide. What is its area in square centimeters?|45|Area
+4|Measurement|Easy|A rectangular box is 4 cm long, 4 cm wide, and 3 cm high. What is its volume in cubic centimeters?|48|Volume
+4|Measurement|Easy|How many millimeters are in 4 centimeters?|40|UnitsofMeasurement
+4|Measurement|Easy|A rectangle is 10 cm long and 7 cm wide. What is its perimeter in centimeters?|34|Perimeter
+4|Measurement|Easy|A square has a side of 11 cm. What is its area in square centimeters?|121|Area
+4|Measurement|Easy|A cube has a side of 5 cm. What is its volume in cubic centimeters?|125|Volume
+4|Measurement|Easy|How many grams are in 5 kilograms?|5000|UnitsofMeasurement
+4|Measurement|Easy|A square has a side of 3 cm. What is its perimeter in centimeters?|12|Perimeter
+4|Measurement|Easy|A rectangle is 11 cm long and 8 cm wide. What is its area in square centimeters?|88|Area
+4|Measurement|Easy|A rectangular box is 3 cm long, 3 cm wide, and 3 cm high. What is its volume in cubic centimeters?|27|Volume
+4|Measurement|Easy|How many grams are in 9 kilograms?|9000|UnitsofMeasurement
+4|Measurement|Easy|A square has a side of 9 cm. What is its perimeter in centimeters?|36|Perimeter
+4|Measurement|Easy|A rectangle is 5 cm long and 8 cm wide. What is its area in square centimeters?|40|Area
+4|Measurement|Easy|A cube has a side of 2 cm. What is its volume in cubic centimeters?|8|Volume
+4|Measurement|Medium|How many centimeters are in 16 meters?|1600|UnitsofMeasurement
+4|Measurement|Medium|An equilateral triangle has sides of 5 cm. What is its perimeter in centimeters?|15|Perimeter
+4|Measurement|Medium|A rectangular garden is 29 m long and 19 m wide. What is its area in square meters?|551|Area
+4|Measurement|Medium|A rectangular box is 4 cm long, 6 cm wide, and 7 cm high. What is its volume in cubic centimeters?|168|Volume
+4|Measurement|Medium|How many milliliters are in 11 liters?|11000|UnitsofMeasurement
+4|Measurement|Medium|A rectangular garden is 36 m long and 12 m wide. What is its perimeter in meters?|96|Perimeter
+4|Measurement|Medium|A rectangular garden is 28 m long and 18 m wide. What is its area in square meters?|504|Area
+4|Measurement|Medium|A rectangular box is 8 cm long, 4 cm wide, and 5 cm high. What is its volume in cubic centimeters?|160|Volume
+4|Measurement|Medium|How many millimeters are in 10 centimeters?|100|UnitsofMeasurement
+4|Measurement|Medium|An equilateral triangle has sides of 19 cm. What is its perimeter in centimeters?|57|Perimeter
+4|Measurement|Medium|A rectangular garden is 28 m long and 14 m wide. What is its area in square meters?|392|Area
+4|Measurement|Medium|A rectangular box is 4 cm long, 4 cm wide, and 7 cm high. What is its volume in cubic centimeters?|112|Volume
+4|Measurement|Medium|How many grams are in 16 kilograms?|16000|UnitsofMeasurement
+4|Measurement|Medium|A rectangular garden is 18 m long and 7 m wide. What is its perimeter in meters?|50|Perimeter
+4|Measurement|Medium|A rectangular garden is 21 m long and 4 m wide. What is its area in square meters?|84|Area
+4|Measurement|Medium|A rectangular box is 4 cm long, 6 cm wide, and 4 cm high. What is its volume in cubic centimeters?|96|Volume
+4|Measurement|Hard|How many milliliters are in 3 liters and 750 milliliters?|3750|UnitsofMeasurement
+4|Measurement|Hard|A square has a perimeter of 48 cm. What is the length of one side in centimeters?|12|Perimeter
+4|Measurement|Hard|A square has an area of 196 square cm. What is the length of one side in centimeters?|14|Area
+4|Measurement|Hard|A cube has a side of 7 cm. What is its volume in cubic centimeters?|343|Volume
+4|Measurement|Hard|How many millimeters are in 2 centimeters and 5 millimeters?|25|UnitsofMeasurement
+4|Measurement|Hard|A square has a perimeter of 76 cm. What is the length of one side in centimeters?|19|Perimeter
+4|Measurement|Hard|A rectangle has an area of 55 square cm and a length of 5 cm. What is its width in centimeters?|11|Area
+4|Measurement|Hard|A cube has a side of 8 cm. What is its volume in cubic centimeters?|512|Volume
+4|Measurement|Hard|How many grams are in 6 kilograms and 650 grams?|6650|UnitsofMeasurement
+4|Measurement|Hard|A rectangle has a perimeter of 36 cm and a length of 14 cm. What is its width in centimeters?|4|Perimeter
+4|Measurement|Hard|A square has an area of 121 square cm. What is the length of one side in centimeters?|11|Area
+4|Measurement|Hard|A rectangular box is 5 cm long, 11 cm wide, and 9 cm high. What is its volume in cubic centimeters?|495|Volume
+4|Measurement|Hard|How many kilograms are in 6000 grams?|6|UnitsofMeasurement
+4|Measurement|Hard|A rectangle has a perimeter of 54 cm and a length of 22 cm. What is its width in centimeters?|5|Perimeter
+4|Measurement|Hard|A rectangle has an area of 135 square cm and a length of 15 cm. What is its width in centimeters?|9|Area
+4|Measurement|Hard|A rectangular box is 6 cm long, 11 cm wide, and 8 cm high. What is its volume in cubic centimeters?|528|Volume
+4|Geometry|Easy|An angle and 99 degrees are supplementary. What is the missing angle in degrees?|81|Angles
+4|Geometry|Easy|Two angles of a triangle measure 45 degrees and 21 degrees. What is the third angle in degrees?|114|Triangles
+4|Geometry|Easy|How many sides does a hexagon have?|6|Polygons
+4|Geometry|Easy|How many lines of symmetry does an equilateral triangle have?|3|Symmetry
+4|Geometry|Easy|An angle and 121 degrees are supplementary. What is the missing angle in degrees?|59|Angles
+4|Geometry|Easy|Two angles of a triangle measure 23 degrees and 66 degrees. What is the third angle in degrees?|91|Triangles
+4|Geometry|Easy|How many sides does a heptagon have?|7|Polygons
+4|Geometry|Easy|How many lines of symmetry does a rhombus that is not a square have?|2|Symmetry
+4|Geometry|Easy|An angle and 15 degrees are complementary. What is the missing angle in degrees?|75|Angles
+4|Geometry|Easy|Two angles of a triangle measure 50 degrees and 45 degrees. What is the third angle in degrees?|85|Triangles
+4|Geometry|Easy|How many corners (vertices) does a heptagon have?|7|Polygons
+4|Geometry|Easy|How many lines of symmetry does a rectangle that is not a square have?|2|Symmetry
+4|Geometry|Easy|An angle and 62 degrees are complementary. What is the missing angle in degrees?|28|Angles
+4|Geometry|Easy|Two angles of a triangle measure 61 degrees and 43 degrees. What is the third angle in degrees?|76|Triangles
+4|Geometry|Easy|How many corners (vertices) does a hexagon have?|6|Polygons
+4|Geometry|Easy|How many lines of symmetry does a square have?|4|Symmetry
+4|Geometry|Medium|Two angles are on a straight line. One measures 23 degrees. What is the other angle in degrees?|157|Angles
+4|Geometry|Medium|A right triangle has one acute angle of 28 degrees. What is the other acute angle in degrees?|62|Triangles
+4|Geometry|Medium|A regular hexagon has sides of 6 cm. What is its perimeter in centimeters?|36|Polygons
+4|Geometry|Medium|How many lines of symmetry does a regular pentagon have?|5|Symmetry
+4|Geometry|Medium|Two angles are on a straight line. One measures 70 degrees. What is the other angle in degrees?|110|Angles
+4|Geometry|Medium|A right triangle has one acute angle of 61 degrees. What is the other acute angle in degrees?|29|Triangles
+4|Geometry|Medium|A regular pentagon has sides of 9 cm. What is its perimeter in centimeters?|45|Polygons
+4|Geometry|Medium|How many lines of symmetry does a regular heptagon have?|7|Symmetry
+4|Geometry|Medium|Two angles are on a straight line. One measures 118 degrees. What is the other angle in degrees?|62|Angles
+4|Geometry|Medium|An isosceles triangle has two equal angles of 59 degrees each. What is the third angle in degrees?|62|Triangles
+4|Geometry|Medium|A regular hexagon has sides of 4 cm. What is its perimeter in centimeters?|24|Polygons
+4|Geometry|Medium|How many lines of symmetry does a rectangle that is not a square have?|2|Symmetry
+4|Geometry|Medium|Two angles are on a straight line. One measures 116 degrees. What is the other angle in degrees?|64|Angles
+4|Geometry|Medium|An isosceles triangle has two equal angles of 50 degrees each. What is the third angle in degrees?|80|Triangles
+4|Geometry|Medium|A regular pentagon has sides of 3 cm. What is its perimeter in centimeters?|15|Polygons
+4|Geometry|Medium|How many lines of symmetry does a rhombus that is not a square have?|2|Symmetry
+4|Geometry|Hard|A straight angle (180 degrees) is divided into three angles. Two of them measure 28 degrees and 80 degrees. What is the third angle in degrees?|72|Angles
+4|Geometry|Hard|An isosceles triangle has two equal sides of 6 cm and a base of 5 cm. What is its perimeter in centimeters?|17|Triangles
+4|Geometry|Hard|A regular octagon has sides of 14 cm. What is its perimeter in centimeters?|112|Polygons
+4|Geometry|Hard|How many lines of symmetry do a regular pentagon and a square have in all?|9|Symmetry
+4|Geometry|Hard|A straight angle (180 degrees) is divided into three angles. Two of them measure 68 degrees and 76 degrees. What is the third angle in degrees?|36|Angles
+4|Geometry|Hard|An isosceles triangle has two equal sides of 24 cm and a base of 25 cm. What is its perimeter in centimeters?|73|Triangles
+4|Geometry|Hard|A regular hexagon has a perimeter of 36 cm. What is the length of one side in centimeters?|6|Polygons
+4|Geometry|Hard|How many lines of symmetry do an equilateral triangle and a rhombus that is not a square have in all?|5|Symmetry
+4|Geometry|Hard|A straight angle (180 degrees) is divided into three angles. Two of them measure 36 degrees and 80 degrees. What is the third angle in degrees?|64|Angles
+4|Geometry|Hard|An equilateral triangle has sides of 15 cm. What is its perimeter in centimeters?|45|Triangles
+4|Geometry|Hard|A regular decagon has a perimeter of 110 cm. What is the length of one side in centimeters?|11|Polygons
+4|Geometry|Hard|How many lines of symmetry do a regular pentagon and a scalene triangle have in all?|5|Symmetry
+4|Geometry|Hard|A straight angle (180 degrees) is divided into three angles. Two of them measure 51 degrees and 46 degrees. What is the third angle in degrees?|83|Angles
+4|Geometry|Hard|An isosceles triangle has two equal sides of 16 cm and a base of 16 cm. What is its perimeter in centimeters?|48|Triangles
+4|Geometry|Hard|A regular decagon has sides of 13 cm. What is its perimeter in centimeters?|130|Polygons
+4|Geometry|Hard|How many lines of symmetry do an isosceles triangle and a rhombus that is not a square have in all?|3|Symmetry
+4|Algebra|Easy|What is the next number in this pattern: 2, 12, 22, 32, 42, ___?|52|NumberPattern
+4|Algebra|Easy|Find the missing number: ___ + 7 = 32.|25|MissingNumber
+4|Algebra|Easy|Solve for x: x + 6 = 12.|6|BasicEquation
+4|Algebra|Easy|A notebook costs 6 pesos. How much do 7 notebooks cost?|42|RatioProportion
+4|Algebra|Easy|What is the next number in this pattern: 18, 23, 28, 33, 38, ___?|43|NumberPattern
+4|Algebra|Easy|Find the missing number: ___ + 18 = 22.|4|MissingNumber
+4|Algebra|Easy|Solve for x: x + 8 = 34.|26|BasicEquation
+4|Algebra|Easy|A folder costs 19 pesos. How much do 8 folders cost?|152|RatioProportion
+4|Algebra|Easy|What is the next number in this pattern: 10, 13, 16, 19, 22, ___?|25|NumberPattern
+4|Algebra|Easy|Find the missing number: 20 + ___ = 47.|27|MissingNumber
+4|Algebra|Easy|Solve for x: x + 20 = 32.|12|BasicEquation
+4|Algebra|Easy|A pencil costs 17 pesos. How much do 8 pencils cost?|136|RatioProportion
+4|Algebra|Easy|What is the next number in this pattern: 4, 6, 8, 10, 12, ___?|14|NumberPattern
+4|Algebra|Easy|Find the missing number: 20 + ___ = 25.|5|MissingNumber
+4|Algebra|Easy|Solve for x: x + 7 = 22.|15|BasicEquation
+4|Algebra|Easy|A pencil costs 17 pesos. How much do 2 pencils cost?|34|RatioProportion
+4|Algebra|Medium|What is the next number in this pattern: 137, 128, 119, 110, 101, ___?|92|NumberPattern
+4|Algebra|Medium|Find the missing number: ___ - 10 = 19.|29|MissingNumber
+4|Algebra|Medium|Solve for x: x/8 = 12.|12|BasicEquation
+4|Algebra|Medium|2 rulers cost 20 pesos. How much does 1 ruler cost?|10|RatioProportion
+4|Algebra|Medium|What is the next number in this pattern: 131, 128, 125, 122, 119, ___?|116|NumberPattern
+4|Algebra|Medium|Find the missing number: ___ x 2 = 6.|3|MissingNumber
+4|Algebra|Medium|Solve for x: 2x = 14.|7|BasicEquation
+4|Algebra|Medium|Solve for x: 3/2 = 21/x.|14|RatioProportion
+4|Algebra|Medium|What is the next number in this pattern: 141, 135, 129, 123, 117, ___?|111|NumberPattern
+4|Algebra|Medium|Find the missing number: 61 - ___ = 33.|28|MissingNumber
+4|Algebra|Medium|Solve for x: 6x = 42.|7|BasicEquation
+4|Algebra|Medium|Solve for x: 1/5 = 9/x.|45|RatioProportion
+4|Algebra|Medium|What is the next number in this pattern: 79, 71, 63, 55, 47, ___?|39|NumberPattern
+4|Algebra|Medium|Find the missing number: 73 - ___ = 41.|32|MissingNumber
+4|Algebra|Medium|Solve for x: 9x = 45.|5|BasicEquation
+4|Algebra|Medium|6 pencils cost 72 pesos. How much does 1 pencil cost?|12|RatioProportion
+4|Algebra|Hard|What is the next number in this pattern: 4, 12, 36, 108, ___?|324|NumberPattern
+4|Algebra|Hard|Find the missing number: ___ + 406 = 536.|130|MissingNumber
+4|Algebra|Hard|Solve for x: 2x + 7 = 17.|5|BasicEquation
+4|Algebra|Hard|The ratio of boys to girls in a class is 4:3. If there are 12 boys, how many girls are there?|9|RatioProportion
+4|Algebra|Hard|What is the next number in this pattern: 1, 3, 9, 27, ___?|81|NumberPattern
+4|Algebra|Hard|Find the missing number: ___ + 232 = 591.|359|MissingNumber
+4|Algebra|Hard|Solve for x: 4x - 5 = 51.|14|BasicEquation
+4|Algebra|Hard|The ratio of boys to girls in a class is 3:5. If there are 12 boys, how many girls are there?|20|RatioProportion
+4|Algebra|Hard|What is the next number in this pattern: 2, 4, 8, 16, ___?|32|NumberPattern
+4|Algebra|Hard|Find the missing number: ___ + 393 = 782.|389|MissingNumber
+4|Algebra|Hard|Solve for x: 3x - 3 = 12.|5|BasicEquation
+4|Algebra|Hard|The ratio of boys to girls in a class is 2:3. If there are 4 boys, how many girls are there?|6|RatioProportion
+4|Algebra|Hard|What is the next number in this pattern: 3, 9, 27, 81, ___?|243|NumberPattern
+4|Algebra|Hard|Find the missing number: ___ divided by 7 = 10.|70|MissingNumber
+4|Algebra|Hard|Solve for x: 3x + 2 = 23.|7|BasicEquation
+4|Algebra|Hard|The ratio of boys to girls in a class is 3:1. If there are 18 boys, how many girls are there?|6|RatioProportion
+5|Arithmetic|Easy|What is 822 + 810?|1632|Addition
+5|Arithmetic|Easy|What is 380 - 204?|176|Subtraction
+5|Arithmetic|Easy|A book costs 34 pesos. How much do 9 books cost?|306|Multiplication
+5|Arithmetic|Easy|What is 231 divided by 3?|77|Division
+5|Arithmetic|Easy|What is 887 + 752?|1639|Addition
+5|Arithmetic|Easy|What is 919 - 734?|185|Subtraction
+5|Arithmetic|Easy|What is 32 x 7?|224|Multiplication
+5|Arithmetic|Easy|What is 891 divided by 9?|99|Division
+5|Arithmetic|Easy|Carla has 387 candies. Ben gives Carla 620 more candies. How many candies does Carla have now?|1007|Addition
+5|Arithmetic|Easy|Ben had 826 coins and gave away 541. How many coins are left?|285|Subtraction
+5|Arithmetic|Easy|What is 11 x 3?|33|Multiplication
+5|Arithmetic|Easy|Mia shares 72 candies equally among 2 friends. How many candies does each friend get?|36|Division
+5|Arithmetic|Easy|What is 221 + 129?|350|Addition
+5|Arithmetic|Easy|What is 841 - 608?|233|Subtraction
+5|Arithmetic|Easy|What is 64 x 7?|448|Multiplication
+5|Arithmetic|Easy|What is 208 divided by 4?|52|Division
+5|Arithmetic|Medium|What is 4764 + 4502?|9266|Addition
+5|Arithmetic|Medium|Ella had 5668 stamps and gave away 1036. How many stamps are left?|4632|Subtraction
+5|Arithmetic|Medium|What is 25 x 68?|1700|Multiplication
+5|Arithmetic|Medium|What is 266 divided by 19?|14|Division
+5|Arithmetic|Medium|What is 2605 + 1977?|4582|Addition
+5|Arithmetic|Medium|What is 9911 - 2380?|7531|Subtraction
+5|Arithmetic|Medium|What is 31 x 90?|2790|Multiplication
+5|Arithmetic|Medium|What is 800 divided by 25?|32|Division
+5|Arithmetic|Medium|What is 4560 + 6364?|10924|Addition
+5|Arithmetic|Medium|Rosa had 8641 beads and gave away 5964. How many beads are left?|2677|Subtraction
+5|Arithmetic|Medium|A notebook costs 27 pesos. How much do 70 notebooks cost?|1890|Multiplication
+5|Arithmetic|Medium|What is 575 divided by 25?|23|Division
+5|Arithmetic|Medium|What is 7478 + 8158?|15636|Addition
+5|Arithmetic|Medium|What is 9907 - 8502?|1405|Subtraction
+5|Arithmetic|Medium|A folder costs 74 pesos. How much do 35 folders cost?|2590|Multiplication
+5|Arithmetic|Medium|What is 255 divided by 15?|17|Division
+5|Arithmetic|Hard|What is 61455 + 37177?|98632|Addition
+5|Arithmetic|Hard|What is 42264 - 14050?|28214|Subtraction
+5|Arithmetic|Hard|What is 404 x 17?|6868|Multiplication
+5|Arithmetic|Hard|What is 804 divided by 12?|67|Division
+5|Arithmetic|Hard|What is 16830 + 95190?|112020|Addition
+5|Arithmetic|Hard|What is 74904 - 36755?|38149|Subtraction
+5|Arithmetic|Hard|What is 783 x 11?|8613|Multiplication
+5|Arithmetic|Hard|What is 2077 divided by 31?|67|Division
+5|Arithmetic|Hard|What is 47408 + 55106?|102514|Addition
+5|Arithmetic|Hard|What is 76795 - 40329?|36466|Subtraction
+5|Arithmetic|Hard|What is 2.9 x 5?|14.5|Multiplication
+5|Arithmetic|Hard|What is 1624 divided by 29?|56|Division
+5|Arithmetic|Hard|Mia has 87996 marbles. Carla gives Mia 64955 more marbles. How many marbles does Mia have now?|152951|Addition
+5|Arithmetic|Hard|Ella had 73332 beads and gave away 67074. How many beads are left?|6258|Subtraction
+5|Arithmetic|Hard|What is 708 x 66?|46728|Multiplication
+5|Arithmetic|Hard|What is 1739 divided by 47?|37|Division
+5|Measurement|Easy|How many centimeters are in 7.5 meters?|750|UnitsofMeasurement
+5|Measurement|Easy|A rectangle is 34 cm long and 16 cm wide. What is its perimeter in centimeters?|100|Perimeter
+5|Measurement|Easy|A rectangle is 20 m long and 6 m wide. What is its area in square meters?|120|Area
+5|Measurement|Easy|A rectangular box is 6 cm long, 10 cm wide, and 6 cm high. What is its volume in cubic centimeters?|360|Volume
+5|Measurement|Easy|How many milliliters are in 8.6 liters?|8600|UnitsofMeasurement
+5|Measurement|Easy|A rectangle is 42 cm long and 29 cm wide. What is its perimeter in centimeters?|142|Perimeter
+5|Measurement|Easy|A rectangle is 36 m long and 26 m wide. What is its area in square meters?|936|Area
+5|Measurement|Easy|A rectangular box is 5 cm long, 8 cm wide, and 10 cm high. What is its volume in cubic centimeters?|400|Volume
+5|Measurement|Easy|How many millimeters are in 6.9 centimeters?|69|UnitsofMeasurement
+5|Measurement|Easy|A triangle has sides of 10 cm, 14 cm, and 12 cm. What is its perimeter in centimeters?|36|Perimeter
+5|Measurement|Easy|A triangle has a base of 12 cm and a height of 10 cm. What is its area in square centimeters?|60|Area
+5|Measurement|Easy|A rectangular box is 7 cm long, 6 cm wide, and 3 cm high. What is its volume in cubic centimeters?|126|Volume
+5|Measurement|Easy|How many meters are in 8.6 kilometers?|8600|UnitsofMeasurement
+5|Measurement|Easy|A triangle has sides of 27 cm, 20 cm, and 17 cm. What is its perimeter in centimeters?|64|Perimeter
+5|Measurement|Easy|A triangle has a base of 8 cm and a height of 19 cm. What is its area in square centimeters?|76|Area
+5|Measurement|Easy|A rectangular box is 10 cm long, 8 cm wide, and 6 cm high. What is its volume in cubic centimeters?|480|Volume
+5|Measurement|Medium|How many kilometers are in 8800 meters?|8.8|UnitsofMeasurement
+5|Measurement|Medium|A rectangle has a perimeter of 118 m and a width of 24 m. What is its length in meters?|35|Perimeter
+5|Measurement|Medium|A triangle has a base of 28 cm and a height of 25 cm. What is its area in square centimeters?|350|Area
+5|Measurement|Medium|A box has a volume of 300 cubic cm. Its length is 10 cm and its width is 6 cm. What is its height in centimeters?|5|Volume
+5|Measurement|Medium|How many kilograms are in 2900 grams?|2.9|UnitsofMeasurement
+5|Measurement|Medium|The perimeter of a triangle is 28 cm. Two of its sides are 8 cm and 10 cm. How long is the third side in centimeters?|10|Perimeter
+5|Measurement|Medium|A triangle has a base of 30 cm and a height of 20 cm. What is its area in square centimeters?|300|Area
+5|Measurement|Medium|A box has a volume of 240 cubic cm. Its length is 8 cm and its width is 6 cm. What is its height in centimeters?|5|Volume
+5|Measurement|Medium|How many kilograms are in 8700 grams?|8.7|UnitsofMeasurement
+5|Measurement|Medium|The perimeter of a triangle is 55 cm. Two of its sides are 15 cm and 14 cm. How long is the third side in centimeters?|26|Perimeter
+5|Measurement|Medium|A triangle has a base of 10 cm and a height of 21 cm. What is its area in square centimeters?|105|Area
+5|Measurement|Medium|A box has a volume of 180 cubic cm. Its length is 5 cm and its width is 9 cm. What is its height in centimeters?|4|Volume
+5|Measurement|Medium|How many kilograms are in 7200 grams?|7.2|UnitsofMeasurement
+5|Measurement|Medium|A rectangle has a perimeter of 126 m and a width of 29 m. What is its length in meters?|34|Perimeter
+5|Measurement|Medium|A triangle has a base of 11 cm and a height of 26 cm. What is its area in square centimeters?|143|Area
+5|Measurement|Medium|A box has a volume of 210 cubic cm. Its length is 7 cm and its width is 10 cm. What is its height in centimeters?|3|Volume
+5|Measurement|Hard|How many grams are in 1.96 kilograms?|1960|UnitsofMeasurement
+5|Measurement|Hard|A rectangular garden is 26.9 m long and 15.2 m wide. How many meters of fence are needed to go around it?|84.2|Perimeter
+5|Measurement|Hard|A figure is made of two rectangles. One is 16 cm by 11 cm and the other is 6 cm by 5 cm. What is the total area in square centimeters?|206|Area
+5|Measurement|Hard|A cube has a side of 14 cm. What is its volume in cubic centimeters?|2744|Volume
+5|Measurement|Hard|How many centimeters are in 2.43 meters?|243|UnitsofMeasurement
+5|Measurement|Hard|A square has a side of 16.4 cm. What is its perimeter in centimeters?|65.6|Perimeter
+5|Measurement|Hard|A figure is made of two rectangles. One is 12 cm by 16 cm and the other is 4 cm by 7 cm. What is the total area in square centimeters?|220|Area
+5|Measurement|Hard|A fish tank is 45 cm long, 35 cm wide, and 20 cm high. What is its volume in cubic centimeters?|31500|Volume
+5|Measurement|Hard|How many grams are in 3.65 kilograms?|3650|UnitsofMeasurement
+5|Measurement|Hard|A square has a side of 6.5 cm. What is its perimeter in centimeters?|26|Perimeter
+5|Measurement|Hard|A figure is made of two rectangles. One is 29 cm by 11 cm and the other is 4 cm by 9 cm. What is the total area in square centimeters?|355|Area
+5|Measurement|Hard|A cube has a side of 10 cm. What is its volume in cubic centimeters?|1000|Volume
+5|Measurement|Hard|How many grams are in 8.66 kilograms?|8660|UnitsofMeasurement
+5|Measurement|Hard|A rectangular garden is 13.8 m long and 18.5 m wide. How many meters of fence are needed to go around it?|64.6|Perimeter
+5|Measurement|Hard|A figure is made of two rectangles. One is 26 cm by 18 cm and the other is 7 cm by 4 cm. What is the total area in square centimeters?|496|Area
+5|Measurement|Hard|A cube has a side of 13 cm. What is its volume in cubic centimeters?|2197|Volume
+5|Geometry|Easy|An angle and 55 degrees are supplementary. What is the missing angle in degrees?|125|Angles
+5|Geometry|Easy|Two angles of a triangle measure 48 degrees and 89 degrees. What is the third angle in degrees?|43|Triangles
+5|Geometry|Easy|A regular octagon has sides of 16 cm. What is its perimeter in centimeters?|128|Polygons
+5|Geometry|Easy|How many lines of symmetry does an equilateral triangle have?|3|Symmetry
+5|Geometry|Easy|An angle and 114 degrees are supplementary. What is the missing angle in degrees?|66|Angles
+5|Geometry|Easy|Two angles of a triangle measure 68 degrees and 54 degrees. What is the third angle in degrees?|58|Triangles
+5|Geometry|Easy|A regular pentagon has sides of 3 cm. What is its perimeter in centimeters?|15|Polygons
+5|Geometry|Easy|How many lines of symmetry does a scalene triangle have?|0|Symmetry
+5|Geometry|Easy|An angle and 69 degrees are supplementary. What is the missing angle in degrees?|111|Angles
+5|Geometry|Easy|Two angles of a triangle measure 39 degrees and 59 degrees. What is the third angle in degrees?|82|Triangles
+5|Geometry|Easy|A regular pentagon has sides of 20 cm. What is its perimeter in centimeters?|100|Polygons
+5|Geometry|Easy|How many lines of symmetry does a regular pentagon have?|5|Symmetry
+5|Geometry|Easy|An angle and 70 degrees are supplementary. What is the missing angle in degrees?|110|Angles
+5|Geometry|Easy|Two angles of a triangle measure 70 degrees and 56 degrees. What is the third angle in degrees?|54|Triangles
+5|Geometry|Easy|A regular decagon has sides of 4 cm. What is its perimeter in centimeters?|40|Polygons
+5|Geometry|Easy|How many lines of symmetry does a square have?|4|Symmetry
+5|Geometry|Medium|Two straight lines cross each other. One of the angles measures 36 degrees. What is the measure of an angle next to it in degrees?|144|Angles
+5|Geometry|Medium|An isosceles triangle has a top angle of 92 degrees. What is the measure of each base angle in degrees?|44|Triangles
+5|Geometry|Medium|What is the sum of the interior angles of a hexagon in degrees?|720|Polygons
+5|Geometry|Medium|How many lines of symmetry does a regular hexagon have?|6|Symmetry
+5|Geometry|Medium|Two straight lines cross each other. One of the angles measures 106 degrees. What is the measure of the angle opposite it in degrees?|106|Angles
+5|Geometry|Medium|An isosceles triangle has a top angle of 98 degrees. What is the measure of each base angle in degrees?|41|Triangles
+5|Geometry|Medium|What is the sum of the interior angles of a pentagon in degrees?|540|Polygons
+5|Geometry|Medium|How many lines of symmetry does a scalene triangle have?|0|Symmetry
+5|Geometry|Medium|Two straight lines cross each other. One of the angles measures 130 degrees. What is the measure of the angle opposite it in degrees?|130|Angles
+5|Geometry|Medium|An isosceles triangle has a top angle of 50 degrees. What is the measure of each base angle in degrees?|65|Triangles
+5|Geometry|Medium|What is the sum of the interior angles of a quadrilateral in degrees?|360|Polygons
+5|Geometry|Medium|How many lines of symmetry does a rhombus that is not a square have?|2|Symmetry
+5|Geometry|Medium|Two straight lines cross each other. One of the angles measures 40 degrees. What is the measure of an angle next to it in degrees?|140|Angles
+5|Geometry|Medium|An isosceles triangle has a top angle of 102 degrees. What is the measure of each base angle in degrees?|39|Triangles
+5|Geometry|Medium|What is the sum of the interior angles of a triangle in degrees?|180|Polygons
+5|Geometry|Medium|How many lines of symmetry does an isosceles triangle have?|1|Symmetry
+5|Geometry|Hard|An angle measuring 60 degrees is divided into two equal parts by a line. What is the measure of each part in degrees?|30|Angles
+5|Geometry|Hard|An isosceles triangle has a perimeter of 57 cm and a base of 25 cm. How long is each of the equal sides in centimeters?|16|Triangles
+5|Geometry|Hard|A regular nonagon has a perimeter of 45 cm. What is the length of one side in centimeters?|5|Polygons
+5|Geometry|Hard|How many lines of symmetry do a scalene triangle and a kite that is not a rhombus have in all?|1|Symmetry
+5|Geometry|Hard|An angle measuring 86 degrees is divided into two equal parts by a line. What is the measure of each part in degrees?|43|Angles
+5|Geometry|Hard|An equilateral triangle has a perimeter of 90 cm. How long is each side in centimeters?|30|Triangles
+5|Geometry|Hard|A regular nonagon has a perimeter of 54 cm. What is the length of one side in centimeters?|6|Polygons
+5|Geometry|Hard|How many lines of symmetry do a regular heptagon and an equilateral triangle have in all?|10|Symmetry
+5|Geometry|Hard|An angle measuring 58 degrees is divided into two equal parts by a line. What is the measure of each part in degrees?|29|Angles
+5|Geometry|Hard|An isosceles triangle has a perimeter of 44 cm and a base of 8 cm. How long is each of the equal sides in centimeters?|18|Triangles
+5|Geometry|Hard|A regular dodecagon has a perimeter of 192 cm. What is the length of one side in centimeters?|16|Polygons
+5|Geometry|Hard|How many lines of symmetry do a kite that is not a rhombus and a regular pentagon have in all?|6|Symmetry
+5|Geometry|Hard|An angle measuring 96 degrees is divided into two equal parts by a line. What is the measure of each part in degrees?|48|Angles
+5|Geometry|Hard|An equilateral triangle has a perimeter of 63 cm. How long is each side in centimeters?|21|Triangles
+5|Geometry|Hard|What is the sum of the interior angles of a dodecagon in degrees?|1800|Polygons
+5|Geometry|Hard|How many lines of symmetry do a regular heptagon and a rhombus that is not a square have in all?|9|Symmetry
+5|Algebra|Easy|What is the next number in this pattern: 8, 32, 56, 80, 104, ___?|128|NumberPattern
+5|Algebra|Easy|Find the missing number: ___ + 495 = 989.|494|MissingNumber
+5|Algebra|Easy|Solve for x: x/12 = 16.|16|BasicEquation
+5|Algebra|Easy|2 cups of rice are needed for 5 people. How many cups are needed for 20 people?|8|RatioProportion
+5|Algebra|Easy|What is the next number in this pattern: 8, 20, 32, 44, 56, ___?|68|NumberPattern
+5|Algebra|Easy|Find the missing number: ___ + 301 = 469.|168|MissingNumber
+5|Algebra|Easy|Solve for x: x/6 = 6.|6|BasicEquation
+5|Algebra|Easy|4 cups of rice are needed for 6 people. How many cups are needed for 18 people?|12|RatioProportion
+5|Algebra|Easy|What is the next number in this pattern: 31, 50, 69, 88, 107, ___?|126|NumberPattern
+5|Algebra|Easy|Find the missing number: ___ + 307 = 533.|226|MissingNumber
+5|Algebra|Easy|Solve for x: 4x = 32.|8|BasicEquation
+5|Algebra|Easy|3 cups of rice are needed for 2 people. How many cups are needed for 14 people?|21|RatioProportion
+5|Algebra|Easy|What is the next number in this pattern: 29, 54, 79, 104, 129, ___?|154|NumberPattern
+5|Algebra|Easy|Find the missing number: ___ + 190 = 317.|127|MissingNumber
+5|Algebra|Easy|Solve for x: x/12 = 4.|4|BasicEquation
+5|Algebra|Easy|4 cups of rice are needed for 5 people. How many cups are needed for 10 people?|8|RatioProportion
+5|Algebra|Medium|What is the next number in this pattern: 6, 24, 96, 384, ___?|1536|NumberPattern
+5|Algebra|Medium|Find the missing number: ___ divided by 11 = 10.|110|MissingNumber
+5|Algebra|Medium|Solve for x: 5x + 15 = 90.|15|BasicEquation
+5|Algebra|Medium|Solve for x: 5/10 = 15/x.|30|RatioProportion
+5|Algebra|Medium|What is the next number in this pattern: 1, 3, 9, 27, ___?|81|NumberPattern
+5|Algebra|Medium|Find the missing number: ___ divided by 14 = 9.|126|MissingNumber
+5|Algebra|Medium|Solve for x: 7x - 30 = 124.|22|BasicEquation
+5|Algebra|Medium|Solve for x: 7/7 = 14/x.|14|RatioProportion
+5|Algebra|Medium|What is the next number in this pattern: 1, 4, 16, 64, ___?|256|NumberPattern
+5|Algebra|Medium|Find the missing number: ___ x 12 = 216.|18|MissingNumber
+5|Algebra|Medium|Solve for x: 5x + 37 = 177.|28|BasicEquation
+5|Algebra|Medium|Solve for x: 9/3 = x/24.|72|RatioProportion
+5|Algebra|Medium|What is the next number in this pattern: 3, 6, 12, 24, ___?|48|NumberPattern
+5|Algebra|Medium|Find the missing number: ___ divided by 12 = 15.|180|MissingNumber
+5|Algebra|Medium|Solve for x: 3x + 20 = 53.|11|BasicEquation
+5|Algebra|Medium|Solve for x: 5/4 = x/24.|30|RatioProportion
+5|Algebra|Hard|What is the next number in this pattern: 8, 10, 13, 17, 22, ___?|28|NumberPattern
+5|Algebra|Hard|Find the missing number: ___ x 4 - 19 = 5.|6|MissingNumber
+5|Algebra|Hard|Solve for x: x/3 + 5 = 18.|39|BasicEquation
+5|Algebra|Hard|On a map, 1 cm stands for 8 km. How many kilometers do 2.4 cm stand for?|19.2|RatioProportion
+5|Algebra|Hard|What is the next number in this pattern: 6, 10, 16, 24, 34, ___?|46|NumberPattern
+5|Algebra|Hard|Find the missing number: ___ x 2 + 28 = 60.|16|MissingNumber
+5|Algebra|Hard|Solve for x: 8(x + 13) = 232.|16|BasicEquation
+5|Algebra|Hard|On a map, 1 cm stands for 8 km. How many kilometers do 3.2 cm stand for?|25.6|RatioProportion
+5|Algebra|Hard|What is the next number in this pattern: 7, 11, 16, 22, 29, ___?|37|NumberPattern
+5|Algebra|Hard|Find the missing number: ___ x 2 + 16 = 42.|13|MissingNumber
+5|Algebra|Hard|Solve for x: 7(x + 11) = 175.|14|BasicEquation
+5|Algebra|Hard|A prize of 80 pesos is shared in the ratio 5:3. How many pesos is the larger share?|50|RatioProportion
+5|Algebra|Hard|What is the next number in this pattern: 1, 5, 12, 22, 35, ___?|51|NumberPattern
+5|Algebra|Hard|Find the missing number: ___ x 7 + 24 = 66.|6|MissingNumber
+5|Algebra|Hard|Solve for x: 3(x + 12) = 63.|9|BasicEquation
+5|Algebra|Hard|A prize of 44 pesos is shared in the ratio 6:5. How many pesos is the larger share?|24|RatioProportion
+6|Arithmetic|Easy|What is 4061 + 3337?|7398|Addition
+6|Arithmetic|Easy|What is 9675 - 1437?|8238|Subtraction
+6|Arithmetic|Easy|What is 2.1 x 7?|14.7|Multiplication
+6|Arithmetic|Easy|Carla shares 996 marbles equally among 12 friends. How many marbles does each friend get?|83|Division
+6|Arithmetic|Easy|What is 1429 + 3863?|5292|Addition
+6|Arithmetic|Easy|What is 7196 - 2285?|4911|Subtraction
+6|Arithmetic|Easy|What is 512 x 7?|3584|Multiplication
+6|Arithmetic|Easy|What is 3408 divided by 48?|71|Division
+6|Arithmetic|Easy|What is 8526 + 8588?|17114|Addition
+6|Arithmetic|Easy|Ana had 6901 mangoes and gave away 2854. How many mangoes are left?|4047|Subtraction
+6|Arithmetic|Easy|What is 569 x 9?|5121|Multiplication
+6|Arithmetic|Easy|What is 864 divided by 32?|27|Division
+6|Arithmetic|Easy|What is 5103 + 4839?|9942|Addition
+6|Arithmetic|Easy|What is 5538 - 2016?|3522|Subtraction
+6|Arithmetic|Easy|What is 15.6 x 6?|93.6|Multiplication
+6|Arithmetic|Easy|Dino shares 986 stamps equally among 17 friends. How many stamps does each friend get?|58|Division
+6|Arithmetic|Medium|Kim walked 41.5 km in the morning and 64.8 km in the afternoon. How many kilometers did Kim walk in all?|106.3|Addition
+6|Arithmetic|Medium|What is 40.7 - 10.1?|30.6|Subtraction
+6|Arithmetic|Medium|What is 365 x 21?|7665|Multiplication
+6|Arithmetic|Medium|What is 30.4 divided by 2?|15.2|Division
+6|Arithmetic|Medium|What is 50.3 + 84.5?|134.8|Addition
+6|Arithmetic|Medium|What is 12.9 - 10.6?|2.3|Subtraction
+6|Arithmetic|Medium|What is 359 x 66?|23694|Multiplication
+6|Arithmetic|Medium|What is 26 divided by 4?|6.5|Division
+6|Arithmetic|Medium|What is 49.4 + 54.3?|103.7|Addition
+6|Arithmetic|Medium|What is 24.5 - 14.7?|9.8|Subtraction
+6|Arithmetic|Medium|What is 278 x 40?|11120|Multiplication
+6|Arithmetic|Medium|What is 99.2 divided by 4?|24.8|Division
+6|Arithmetic|Medium|Ian walked 87.5 km in the morning and 66.3 km in the afternoon. How many kilometers did Ian walk in all?|153.8|Addition
+6|Arithmetic|Medium|Ana had 67.8 meters of ribbon and used 18.5 meters. How many meters of ribbon are left?|49.3|Subtraction
+6|Arithmetic|Medium|What is 922 x 90?|82980|Multiplication
+6|Arithmetic|Medium|What is 193.2 divided by 7?|27.6|Division
+6|Arithmetic|Hard|What is 64.78 + 87.02?|151.8|Addition
+6|Arithmetic|Hard|What is 68.69 - 47.54?|21.15|Subtraction
+6|Arithmetic|Hard|What is 3.3 x 3.4?|11.22|Multiplication
+6|Arithmetic|Hard|What is 23.1 divided by 2.1?|11|Division
+6|Arithmetic|Hard|What is 49.52 + 62.37?|111.89|Addition
+6|Arithmetic|Hard|Rosa had 73.09 meters of ribbon and used 10.55 meters. How many meters of ribbon are left?|62.54|Subtraction
+6|Arithmetic|Hard|What is 8.5 x 6.6?|56.1|Multiplication
+6|Arithmetic|Hard|What is 52.8 divided by 6.6?|8|Division
+6|Arithmetic|Hard|What is 46.01 + 40.96 + 3.41?|90.38|Addition
+6|Arithmetic|Hard|What is 32.47 - 18.63?|13.84|Subtraction
+6|Arithmetic|Hard|What is 16.9 x 8.4?|141.96|Multiplication
+6|Arithmetic|Hard|What is 11.1 divided by 3.7?|3|Division
+6|Arithmetic|Hard|What is 53.67 + 33.92 + 17.23?|104.82|Addition
+6|Arithmetic|Hard|What is 68.94 - 42.57?|26.37|Subtraction
+6|Arithmetic|Hard|What is 18.1 x 2.3?|41.63|Multiplication
+6|Arithmetic|Hard|What is 127.8 divided by 7.1?|18|Division
+6|Measurement|Easy|How many grams are in 28.32 kilograms?|28320|UnitsofMeasurement
+6|Measurement|Easy|A triangle has sides of 15.9 cm, 4.9 cm, and 17.9 cm. What is its perimeter in centimeters?|38.7|Perimeter
+6|Measurement|Easy|A triangle has a base of 10 cm and a height of 13.4 cm. What is its area in square centimeters?|67|Area
+6|Measurement|Easy|A rectangular box is 11.1 cm long, 4 cm wide, and 4 cm high. What is its volume in cubic centimeters?|177.6|Volume
+6|Measurement|Easy|How many meters are in 27.91 kilometers?|27910|UnitsofMeasurement
+6|Measurement|Easy|A triangle has sides of 4.4 cm, 16.6 cm, and 12.7 cm. What is its perimeter in centimeters?|33.7|Perimeter
+6|Measurement|Easy|A triangle has a base of 10 cm and a height of 6.2 cm. What is its area in square centimeters?|31|Area
+6|Measurement|Easy|A rectangular box is 8.6 cm long, 9 cm wide, and 7 cm high. What is its volume in cubic centimeters?|541.8|Volume
+6|Measurement|Easy|How many meters are in 20.97 kilometers?|20970|UnitsofMeasurement
+6|Measurement|Easy|A triangle has sides of 5.7 cm, 12.8 cm, and 7.4 cm. What is its perimeter in centimeters?|25.9|Perimeter
+6|Measurement|Easy|A triangle has a base of 12 cm and a height of 8.3 cm. What is its area in square centimeters?|49.8|Area
+6|Measurement|Easy|A rectangular box is 8.7 cm long, 5 cm wide, and 3 cm high. What is its volume in cubic centimeters?|130.5|Volume
+6|Measurement|Easy|How many grams are in 18.87 kilograms?|18870|UnitsofMeasurement
+6|Measurement|Easy|A triangle has sides of 18.9 cm, 13.6 cm, and 6.8 cm. What is its perimeter in centimeters?|39.3|Perimeter
+6|Measurement|Easy|A triangle has a base of 9 cm and a height of 4.8 cm. What is its area in square centimeters?|21.6|Area
+6|Measurement|Easy|A rectangular box is 2.1 cm long, 9 cm wide, and 8 cm high. What is its volume in cubic centimeters?|151.2|Volume
+6|Measurement|Medium|How many meters are in 9239 centimeters?|92.39|UnitsofMeasurement
+6|Measurement|Medium|A rectangle is 39.8 m long and 10.9 m wide. What is its perimeter in meters?|101.4|Perimeter
+6|Measurement|Medium|A rectangle is 15.3 m long and 4.6 m wide. What is its area in square meters?|70.38|Area
+6|Measurement|Medium|A rectangular box has a volume of 260 cubic cm. Its length is 5 cm and its height is 4 cm. What is its width in centimeters?|13|Volume
+6|Measurement|Medium|How many kilometers are in 6050 meters?|6.05|UnitsofMeasurement
+6|Measurement|Medium|A rectangle is 30.2 m long and 14.1 m wide. What is its perimeter in meters?|88.6|Perimeter
+6|Measurement|Medium|A rectangle is 7.8 m long and 11.2 m wide. What is its area in square meters?|87.36|Area
+6|Measurement|Medium|A rectangular box has a volume of 576 cubic cm. Its length is 12 cm and its height is 8 cm. What is its width in centimeters?|6|Volume
+6|Measurement|Medium|How many kilometers are in 9970 meters?|9.97|UnitsofMeasurement
+6|Measurement|Medium|A rectangle is 20.3 m long and 16.1 m wide. What is its perimeter in meters?|72.8|Perimeter
+6|Measurement|Medium|A rectangle is 16.8 m long and 11.5 m wide. What is its area in square meters?|193.2|Area
+6|Measurement|Medium|A rectangular box has a volume of 665 cubic cm. Its length is 19 cm and its height is 7 cm. What is its width in centimeters?|5|Volume
+6|Measurement|Medium|How many liters are in 8260 milliliters?|8.26|UnitsofMeasurement
+6|Measurement|Medium|A rectangle is 14.4 m long and 10.2 m wide. What is its perimeter in meters?|49.2|Perimeter
+6|Measurement|Medium|A rectangle is 12.8 m long and 2.5 m wide. What is its area in square meters?|32|Area
+6|Measurement|Medium|A rectangular box has a volume of 1260 cubic cm. Its length is 20 cm and its height is 7 cm. What is its width in centimeters?|9|Volume
+6|Measurement|Hard|A jug holds 7.9 liters of juice. 25 milliliters are poured out. How many milliliters are left?|7875|UnitsofMeasurement
+6|Measurement|Hard|A rectangle has a perimeter of 71.2 m and a width of 9.5 m. What is its length in meters?|26.1|Perimeter
+6|Measurement|Hard|A triangle has an area of 95 square cm and a base of 10 cm. What is its height in centimeters?|19|Area
+6|Measurement|Hard|A tank is 50 cm long, 40 cm wide, and 20 cm high. How many liters of water can it hold? (1 liter = 1000 cubic cm)|40|Volume
+6|Measurement|Hard|A sack of rice weighs 3.2 kilograms. 175 grams are used. How many grams of rice are left?|3025|UnitsofMeasurement
+6|Measurement|Hard|A rectangle has a perimeter of 40.8 m and a width of 14.6 m. What is its length in meters?|5.8|Perimeter
+6|Measurement|Hard|A rectangular field is 24 m long and 15 m wide. A pond that is 4.3 m long and 2 m wide is in the field. How many square meters of the field are not pond?|351.4|Area
+6|Measurement|Hard|A tank is 50 cm long, 20 cm wide, and 20 cm high. How many liters of water can it hold? (1 liter = 1000 cubic cm)|20|Volume
+6|Measurement|Hard|A trail is 8.6 kilometers long. Ben has already walked 725 meters. How many meters are left?|7875|UnitsofMeasurement
+6|Measurement|Hard|A rectangle has a perimeter of 49.2 m and a width of 6.4 m. What is its length in meters?|18.2|Perimeter
+6|Measurement|Hard|A triangle has an area of 70 square cm and a base of 28 cm. What is its height in centimeters?|5|Area
+6|Measurement|Hard|A tank is 80 cm long, 20 cm wide, and 15 cm high. How many liters of water can it hold? (1 liter = 1000 cubic cm)|24|Volume
+6|Measurement|Hard|A trail is 2.9 kilometers long. Ben has already walked 10 meters. How many meters are left?|2890|UnitsofMeasurement
+6|Measurement|Hard|A rectangle has a perimeter of 44.2 m and a width of 15.3 m. What is its length in meters?|6.8|Perimeter
+6|Measurement|Hard|A rectangular field is 39 m long and 21 m wide. A pond that is 7.9 m long and 8 m wide is in the field. How many square meters of the field are not pond?|755.8|Area
+6|Measurement|Hard|A tank is 70 cm long, 30 cm wide, and 20 cm high. How many liters of water can it hold? (1 liter = 1000 cubic cm)|42|Volume
+6|Geometry|Easy|Three angles on a straight line measure 60 degrees, 56 degrees, and x degrees. What is x?|64|Angles
+6|Geometry|Easy|An isosceles triangle has two base angles of 53 degrees each. What is the top angle in degrees?|74|Triangles
+6|Geometry|Easy|What is the sum of the interior angles of a heptagon in degrees?|900|Polygons
+6|Geometry|Easy|How many lines of symmetry does a square have?|4|Symmetry
+6|Geometry|Easy|Three angles on a straight line measure 78 degrees, 61 degrees, and x degrees. What is x?|41|Angles
+6|Geometry|Easy|An isosceles triangle has two base angles of 76 degrees each. What is the top angle in degrees?|28|Triangles
+6|Geometry|Easy|What is the sum of the interior angles of a nonagon in degrees?|1260|Polygons
+6|Geometry|Easy|How many lines of symmetry does a regular pentagon have?|5|Symmetry
+6|Geometry|Easy|Three angles on a straight line measure 49 degrees, 47 degrees, and x degrees. What is x?|84|Angles
+6|Geometry|Easy|An isosceles triangle has two base angles of 32 degrees each. What is the top angle in degrees?|116|Triangles
+6|Geometry|Easy|What is the sum of the interior angles of a dodecagon in degrees?|1800|Polygons
+6|Geometry|Easy|How many lines of symmetry does a scalene triangle have?|0|Symmetry
+6|Geometry|Easy|Three angles on a straight line measure 53 degrees, 67 degrees, and x degrees. What is x?|60|Angles
+6|Geometry|Easy|An isosceles triangle has two base angles of 77 degrees each. What is the top angle in degrees?|26|Triangles
+6|Geometry|Easy|What is the sum of the interior angles of an octagon in degrees?|1080|Polygons
+6|Geometry|Easy|How many lines of symmetry does a rectangle that is not a square have?|2|Symmetry
+6|Geometry|Medium|Four angles around a point measure 90 degrees, 110 degrees, 80 degrees, and x degrees. What is x?|80|Angles
+6|Geometry|Medium|The angles of a triangle are in the ratio 2:3:5. What is the largest angle in degrees?|90|Triangles
+6|Geometry|Medium|What is the measure of each interior angle of a regular pentagon in degrees?|108|Polygons
+6|Geometry|Medium|A regular polygon has 9 sides. How many lines of symmetry does it have?|9|Symmetry
+6|Geometry|Medium|Four angles around a point measure 65 degrees, 82 degrees, 74 degrees, and x degrees. What is x?|139|Angles
+6|Geometry|Medium|The angles of a triangle are in the ratio 1:3:5. What is the largest angle in degrees?|100|Triangles
+6|Geometry|Medium|What is the measure of each interior angle of a regular nonagon in degrees?|140|Polygons
+6|Geometry|Medium|A regular polygon has 10 sides. How many lines of symmetry does it have?|10|Symmetry
+6|Geometry|Medium|Four angles around a point measure 72 degrees, 94 degrees, 92 degrees, and x degrees. What is x?|102|Angles
+6|Geometry|Medium|The angles of a triangle are in the ratio 2:2:5. What is the largest angle in degrees?|100|Triangles
+6|Geometry|Medium|What is the measure of each interior angle of a regular decagon in degrees?|144|Polygons
+6|Geometry|Medium|How many lines of symmetry does a regular octagon have?|8|Symmetry
+6|Geometry|Medium|Four angles around a point measure 93 degrees, 120 degrees, 62 degrees, and x degrees. What is x?|85|Angles
+6|Geometry|Medium|The angles of a triangle are in the ratio 2:3:4. What is the largest angle in degrees?|80|Triangles
+6|Geometry|Medium|What is the measure of each interior angle of a regular triangle in degrees?|60|Polygons
+6|Geometry|Medium|A regular polygon has 6 sides. How many lines of symmetry does it have?|6|Symmetry
+6|Geometry|Hard|Two angles are supplementary. The larger angle is 3 times the smaller angle. What is the smaller angle in degrees?|45|Angles
+6|Geometry|Hard|Two interior angles of a triangle measure 72 degrees and 70 degrees. What is the exterior angle at the third corner in degrees?|142|Triangles
+6|Geometry|Hard|The interior angles of a polygon add up to 1800 degrees. How many sides does the polygon have?|12|Polygons
+6|Geometry|Hard|How many lines of symmetry do an equilateral triangle and a regular heptagon have in all?|10|Symmetry
+6|Geometry|Hard|Two angles are supplementary. The larger angle is 8 times the smaller angle. What is the smaller angle in degrees?|20|Angles
+6|Geometry|Hard|Two interior angles of a triangle measure 71 degrees and 37 degrees. What is the exterior angle at the third corner in degrees?|108|Triangles
+6|Geometry|Hard|A regular decagon has sides of 11.3 cm. What is its perimeter in centimeters?|113|Polygons
+6|Geometry|Hard|How many lines of symmetry do a kite that is not a rhombus and a regular octagon have in all?|9|Symmetry
+6|Geometry|Hard|Two angles are complementary. The larger angle is 5 times the smaller angle. What is the smaller angle in degrees?|15|Angles
+6|Geometry|Hard|Two interior angles of a triangle measure 29 degrees and 33 degrees. What is the exterior angle at the third corner in degrees?|62|Triangles
+6|Geometry|Hard|The interior angles of a polygon add up to 1440 degrees. How many sides does the polygon have?|10|Polygons
+6|Geometry|Hard|How many lines of symmetry do a regular heptagon and a regular hexagon have in all?|13|Symmetry
+6|Geometry|Hard|Two angles are complementary. The larger angle is 4 times the smaller angle. What is the smaller angle in degrees?|18|Angles
+6|Geometry|Hard|Two interior angles of a triangle measure 27 degrees and 45 degrees. What is the exterior angle at the third corner in degrees?|72|Triangles
+6|Geometry|Hard|The interior angles of a polygon add up to 1080 degrees. How many sides does the polygon have?|8|Polygons
+6|Geometry|Hard|How many lines of symmetry do a rectangle that is not a square and a regular heptagon have in all?|9|Symmetry
+6|Algebra|Easy|What is the next number in this pattern: 5.8, 6.05, 6.3, 6.55, 6.8, ___?|7.05|NumberPattern
+6|Algebra|Easy|Find the missing number: ___ + 3.7 = 30.5.|26.8|MissingNumber
+6|Algebra|Easy|Solve for x: 3x + 31 = 139.|36|BasicEquation
+6|Algebra|Easy|Solve for x: 11/14 = x/112.|88|RatioProportion
+6|Algebra|Easy|What is the next number in this pattern: 3.8, 4.3, 4.8, 5.3, 5.8, ___?|6.3|NumberPattern
+6|Algebra|Easy|Find the missing number: ___ + 15.4 = 42.9.|27.5|MissingNumber
+6|Algebra|Easy|Solve for x: 9x + 16 = 376.|40|BasicEquation
+6|Algebra|Easy|Solve for x: 5/4 = x/12.|15|RatioProportion
+6|Algebra|Easy|What is the next number in this pattern: 7.5, 8.25, 9, 9.75, 10.5, ___?|11.25|NumberPattern
+6|Algebra|Easy|Find the missing number: ___ + 9.5 = 16.7.|7.2|MissingNumber
+6|Algebra|Easy|Solve for x: 8x + 33 = 353.|40|BasicEquation
+6|Algebra|Easy|Solve for x: 12/7 = x/21.|36|RatioProportion
+6|Algebra|Easy|What is the next number in this pattern: 6.2, 6.95, 7.7, 8.45, 9.2, ___?|9.95|NumberPattern
+6|Algebra|Easy|Find the missing number: ___ + 13.8 = 20.1.|6.3|MissingNumber
+6|Algebra|Easy|Solve for x: 10x + 18 = 88.|7|BasicEquation
+6|Algebra|Easy|Solve for x: 8/11 = x/110.|80|RatioProportion
+6|Algebra|Medium|What is the next number in this pattern: 2, 6, 18, 54, ___?|162|NumberPattern
+6|Algebra|Medium|Find the missing number: ___ - 3.41 = 36.08.|39.49|MissingNumber
+6|Algebra|Medium|Solve for x: 11(x - 12) = 154.|26|BasicEquation
+6|Algebra|Medium|The ratio of red marbles to blue marbles is 8:6. There are 182 marbles in all. How many are blue?|78|RatioProportion
+6|Algebra|Medium|What is the next number in this pattern: 96, 48, 24, 12, 6, ___?|3|NumberPattern
+6|Algebra|Medium|Find the missing number: ___ - 4.22 = 25.31.|29.53|MissingNumber
+6|Algebra|Medium|Solve for x: 5x - 24 = 171.|39|BasicEquation
+6|Algebra|Medium|The ratio of red marbles to blue marbles is 7:2. There are 45 marbles in all. How many are blue?|10|RatioProportion
+6|Algebra|Medium|What is the next number in this pattern: 2048, 512, 128, 32, 8, ___?|2|NumberPattern
+6|Algebra|Medium|Find the missing number: ___ - 7.98 = 13.46.|21.44|MissingNumber
+6|Algebra|Medium|Solve for x: 11x - 27 = 248.|25|BasicEquation
+6|Algebra|Medium|The ratio of red marbles to blue marbles is 3:6. There are 108 marbles in all. How many are blue?|72|RatioProportion
+6|Algebra|Medium|What is the next number in this pattern: 2, 4, 8, 16, ___?|32|NumberPattern
+6|Algebra|Medium|Find the missing number: ___ - 3.37 = 16.78.|20.15|MissingNumber
+6|Algebra|Medium|Solve for x: 5x - 24 = 166.|38|BasicEquation
+6|Algebra|Medium|The ratio of red marbles to blue marbles is 2:5. There are 21 marbles in all. How many are blue?|15|RatioProportion
+6|Algebra|Hard|The pattern 5, 13, 21, 29, ... continues. What is the 11th number in the pattern?|85|NumberPattern
+6|Algebra|Hard|Find the missing number: ___ divided by 2.5 = 25.|62.5|MissingNumber
+6|Algebra|Hard|Solve for x: 6x + 16 = 2x + 84.|17|BasicEquation
+6|Algebra|Hard|18 candies are shared among three children in the ratio 1:2:3. How many candies does the child with the largest share get?|9|RatioProportion
+6|Algebra|Hard|The pattern 20, 29, 38, 47, ... continues. What is the 12th number in the pattern?|119|NumberPattern
+6|Algebra|Hard|Find the missing number: ___ x 0.4 = 6.|15|MissingNumber
+6|Algebra|Hard|Solve for x: 6x + 6 = 3x + 21.|5|BasicEquation
+6|Algebra|Hard|190 candies are shared among three children in the ratio 2:5:3. How many candies does the child with the largest share get?|95|RatioProportion
+6|Algebra|Hard|The pattern 12, 19, 26, 33, ... continues. What is the 13th number in the pattern?|96|NumberPattern
+6|Algebra|Hard|Find the missing number: ___ divided by 2.5 = 4.|10|MissingNumber
+6|Algebra|Hard|Solve for x: 8x + 15 = 3x + 75.|12|BasicEquation
+6|Algebra|Hard|A car travels 440 km in 8 hours at a steady speed. How many kilometers will it travel in 10 hours?|550|RatioProportion
+6|Algebra|Hard|The pattern 6, 17, 28, 39, ... continues. What is the 15th number in the pattern?|160|NumberPattern
+6|Algebra|Hard|Find the missing number: ___ x 0.5 = 15.|30|MissingNumber
+6|Algebra|Hard|Solve for x: 8x + 8 = 3x + 23.|3|BasicEquation
+6|Algebra|Hard|100 candies are shared among three children in the ratio 2:5:3. How many candies does the child with the largest share get?|50|RatioProportion

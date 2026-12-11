@@ -1,0 +1,23 @@
+#GRADE 4 DATA
+@SECTION|H1
+@SECTION|H2
+@SECTION|H3
+Nengasca|4|H1|5|5|0|25|2|225|100000.lFAIh36e9G2DFhxJ4HN5Tg==.aKzS1OcnQeNUK9hcBQKGhJtj9+tZAcuKMTEPy+gANMk=|0
+Armas|4|H1|1|1|0|5|0|45|100000.63eedo4PkByFZcrZ01SfcA==.yXbED03cB2pzjlZ8cg6793cDmx5LQcQAHrsz4+7T4Ns=|0
+Carbonera|4|H1|1|1|0|5|0|45|100000.pkRWgt1QdHd4pj/87tmreg==.1DlnDT3awPUKSuFcNDnKmoSSTUlfrbbTfDsVxpCWsLg=|0
+Hererra|4|H1|0|0|0|0|0|0||1
+Pausa|4|H1|0|0|0|0|0|0||1
+Villas|4|H1|0|0|0|0|0|0||1
+Marinduque|4|H1|0|0|0|0|0|0||1
+Pastor|4|H1|0|0|0|0|0|0||1
+Santos|4|H2|0|0|0|0|0|0||1
+Reyes|4|H2|0|0|0|0|0|0||1
+Cruz|4|H2|0|0|0|0|0|0||1
+Bautista|4|H2|0|0|0|0|0|0||1
+Ocampo|4|H2|0|0|0|0|0|0||1
+Garcia|4|H2|0|0|0|0|0|0||1
+Mendoza|4|H2|0|0|0|0|0|0||1
+Torres|4|H2|0|0|0|0|0|0||1
+Tomas|4|H2|0|0|0|0|0|0||1
+Andrada|4|H2|0|0|0|0|0|0||1
+Salvador|4|H3|0|0|0|0|0|0||1

@@ -1,0 +1,7 @@
+#Student|Date|Status|Message
+Ralph|2026-11-20 21:57|Seen|Practice more!
+Rachel|2026-11-21 09:48|Seen|get better at math
+Newstudent|2026-11-26 14:25|Seen|feedback trial
+Nengasca|2026-12-10 21:48|New|Practice and study more.
+Armas|2026-12-11 14:54|Seen|Please study and learn more!
+Armas|2026-12-11 14:54|Seen|Study more and become a better mathematician.
